@@ -1,6 +1,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>しっとる 集客サービス</title>
+<!-- st-analytics -->
+<!-- アクセス解析：Google アナリティクス（G-V3ES329JR0・しっとる制作LP共通）と Microsoft Clarity（zfwj4k0h7d） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V3ES329JR0"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-V3ES329JR0');
+(function(c,l,a,r,i,t,y){
+  c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+  t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+  y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "zfwj4k0h7d");
+</script>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="飲食・美容・治療院・教室・小売など、業種を問わず使える9の集客サービス。SNS投稿、広告、LP、公式LINE、予約、口コミ、スタッフ教育まで。株式会社しっとる">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -596,6 +610,7 @@ footer{padding-block:40px 32px;font-size:13px;color:var(--sub);border-top:1px so
       <p class="note" style="margin-top:14px">掲載の料金・内容は2026年11月6日時点のものです。実績の数値は個別の例で、成果をお約束するものではありません。Instagram・Threads・Facebook は Meta Platforms, Inc. の、LINE は LINEヤフー株式会社の商標です。</p>
     </div>
   </div>
+<p class="st-analytics-note" style="max-width:640px;margin:16px auto 0;padding:0 4px;font-size:11px;line-height:1.7;opacity:.75;text-align:left">このページでは、見られ方を知り、より分かりやすくするために、Google アナリティクスと Microsoft Clarityを使っています。Cookie を使い、ページの閲覧やクリック・スクロールの様子を集めます。これらのツールで、名前や連絡先など、あなたを特定する情報は集めません。詳しくは <a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener" style="color:inherit">Google</a> と <a href="https://privacy.microsoft.com/ja-jp/privacystatement" target="_blank" rel="noopener" style="color:inherit">Microsoft</a> の説明をご覧ください。</p>
 </footer>
 
 <div class="dock" id="dock">
@@ -933,4 +948,49 @@ simList.addEventListener('change',calc);
 /* ===== コピー ===== */
 document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){var t=document.getElementById(b.dataset.copy).textContent;
  try{navigator.clipboard.writeText(t).then(function(){b.textContent='コピーしました'},function(){b.textContent='選択してコピー'})}catch(e){b.textContent='選択してコピー'}})});
+</script>
+<script>
+// 計測：どのボタンが、ページのどこで押されたか／どこまで読まれたかを GA（と Clarity）に送る
+(function(){
+  function send(name, params){
+    try { if (window.gtag) gtag('event', name, params); } catch(e) {}
+    try { if (window.clarity) { clarity('event', name); if (params.position) clarity('set', name, params.position); } } catch(e) {}
+  }
+  function where(el){
+    var s = el.closest('section,header,footer,nav,form,[id]');
+    if (!s) return 'other';
+    if (s.tagName === 'FORM') s = s.closest('section,header,footer,[id]') || s;
+    return s.id || (typeof s.className === 'string' && s.className.split(' ')[0]) || s.tagName.toLowerCase();
+  }
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a,button,[role="tab"]'); if (!a) return;
+    var href = a.getAttribute('href') || '', name;
+    if (/line\.me|lin\.ee/.test(href) || a.classList.contains('js-line')) name = 'line_click';
+    else if (href.indexOf('tel:') === 0) name = 'tel_click';
+    else if (href.indexOf('mailto:') === 0) name = 'mail_click';
+    else if (/x\.com|twitter\.com/.test(href)) name = 'x_click';
+    else if (/instagram\.com/.test(href)) name = 'instagram_click';
+    else if (/forms\.gle|docs\.google\.com\/forms|calendar|calendly|timerex|spirinc|jicoo/.test(href)) name = 'form_link_click';
+    else if (a.tagName === 'BUTTON' && a.type === 'submit') return;
+    else if (a.tagName === 'BUTTON' || a.getAttribute('role') === 'tab') name = 'button_click';
+    else if (href.charAt(0) === '#') name = 'inpage_click';
+    else name = 'link_click';
+    send(name, { position: where(a), label: (a.textContent || a.getAttribute('aria-label') || '').replace(/\s+/g, ' ').trim().slice(0, 40) });
+  }, true);
+  document.addEventListener('submit', function(e){
+    var f = e.target; send('form_submit', { position: where(f), label: f.getAttribute('name') || f.id || 'form' });
+  }, true);
+  if ('IntersectionObserver' in window) {
+    var seen = {};
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        if (!en.isIntersecting) return;
+        var t = en.target, id = t.id || (typeof t.className === 'string' && t.className.split(' ')[0]) || t.tagName.toLowerCase();
+        if (seen[id]) return; seen[id] = 1; io.unobserve(t);
+        send('section_view', { position: id });
+      });
+    }, { rootMargin: '0px 0px -50% 0px' });
+    document.querySelectorAll('body > header, main > header, section, footer').forEach(function(el){ if (!el.parentElement.closest('section')) io.observe(el); });
+  }
+})();
 </script>
