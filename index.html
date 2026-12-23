@@ -600,6 +600,29 @@ table.sttbl .st{display:inline-block;font-family:var(--f-num);font-weight:800;fo
 .tk-menu button:hover{background:rgba(255,255,255,.14)}
 .tk-menu button:focus-visible{outline:3px solid #EF8A2F;outline-offset:-3px}
 .tk-note{font-size:12.5px;color:var(--sub);margin-top:10px}
+
+/* ===== 届くレポート・報告の見本 ===== */
+.rp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+@media (max-width:980px){.rp-grid{grid-template-columns:1fr;max-width:460px;margin-inline:auto}}
+.rp-col{display:grid;grid-template-rows:auto auto 1fr;gap:10px;min-width:0}
+.rp-col h3{font-size:18px}
+.rp-col .when{font-family:var(--f-display);font-weight:900;font-size:13px;color:var(--amber-text);letter-spacing:.04em}
+.rp-ph{border:6px solid #0F2636;border-radius:26px;overflow:hidden;background:#8CABD9;display:grid;grid-template-rows:auto 1fr;box-shadow:var(--shadow)}
+.rp-ph .tk-log{height:auto;min-height:300px;overflow:visible}
+.rp-ph .tk-b{max-width:94%}
+.rp-ph .lk{color:#12858A;text-decoration:underline;word-break:break-all}
+.rp-scr{background:#fff;color:#0F2636;padding:14px;display:grid;gap:10px;align-content:start;font-size:13px;line-height:1.6;min-height:300px}
+.rp-scr h4{font-size:15px}
+.rp-scr .wk{display:flex;gap:6px;flex-wrap:wrap}
+.rp-scr .wk span{border:1px solid #D6E4E5;border-radius:999px;padding:2px 10px;font-size:12px;color:#53706F}
+.rp-scr .wk span.on{background:#12858A;border-color:#12858A;color:#fff;font-weight:700}
+.rp-scr dl{margin:0;display:grid;gap:0}
+.rp-scr dl div{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:baseline;padding:8px 0;border-bottom:1px solid #E4EDEE}
+.rp-scr dt{color:#53706F}
+.rp-scr dd{margin:0;font-family:var(--f-num);font-weight:800;font-size:17px}
+.rp-scr dd.pv{font-family:var(--f-body);font-weight:500;font-size:11.5px;color:#53706F;min-width:74px;text-align:right}
+.rp-scr .jd{background:#E4F2F2;border-radius:10px;padding:8px 10px}
+.rp-scr .jd b{color:#12858A}
 </style>
 
 <header class="top">
@@ -823,6 +846,73 @@ table.sttbl .st{display:inline-block;font-family:var(--f-num);font-weight:800;fo
         <p><b>どれが自分のお店に合うか、1分で分かります。</b>3つの質問に答えるだけ。答えはどこにも送られません。</p>
         <a class="btn main arrow" href="#diagnose">1分診断をする</a>
       </div>
+    </div>
+  </section>
+
+  <!-- 届くもの -->
+  <section class="sec band" id="todoku">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <p class="eyebrow">こんなふうに届きます</p>
+        <h2>レポートとご報告は、公式LINEに届きます</h2>
+        <p>ご契約中のサービスの数字は、毎週と毎月、決まった日に届きます。自分で管理画面を開きに行く必要はありません。下は、届く文面と画面の見本です。</p>
+      </div>
+      <div class="rp-grid">
+        <div class="rp-col rv">
+          <span class="when">毎週月曜 9:00</span>
+          <h3>「レポートができました」のお知らせ</h3>
+          <div class="rp-ph"><div class="tk-bar"><i>S</i>しっとる お知らせ<span>見本</span></div><div class="tk-log">
+            <div class="tk-b sys">月曜 9:00</div>
+            <div class="tk-b">お世話になっております。
+先週（12/14〜12/20）の広告のレポートができました。数字と、広告ごとの判定を見られます。
+
+<span class="lk">（お店専用のレポートのページ）</span>
+
+よろしくお願いいたします。</div>
+            <div class="tk-b">お世話になっております。
+今週のレポートができました（12/14〜12/20の週のKeiroの数字です）。
+下のページからご覧いただけます。
+<span class="lk">（お店専用のレポートのページ）</span>
+よろしくお願いいたします。</div>
+          </div></div>
+        </div>
+        <div class="rp-col rv">
+          <span class="when">リンクを押すと</span>
+          <h3>週ごとのレポートの画面</h3>
+          <div class="rp-ph"><div class="tk-bar"><i>S</i>週のレポート<span>見本</span></div><div class="rp-scr">
+            <h4>12/14〜12/20 の週</h4>
+            <div class="wk"><span>11/30の週</span><span>12/7の週</span><span class="on">12/14の週</span></div>
+            <dl>
+              <div><dt>広告の表示回数</dt><dd>8,920回</dd><dd class="pv">前の週 7,410回</dd></div>
+              <div><dt>広告のクリック</dt><dd>231回</dd><dd class="pv">前の週 188回</dd></div>
+              <div><dt>予約・問い合わせ</dt><dd>5件</dd><dd class="pv">前の週 3件</dd></div>
+              <div><dt>公式LINEの友だち追加</dt><dd>14人</dd><dd class="pv">前の週 9人</dd></div>
+              <div><dt>うち、来た経路が分かった方</dt><dd>12人</dd><dd class="pv">前の週 7人</dd></div>
+            </dl>
+            <div class="jd"><b>広告ごとの判定</b><br>「朝起きると首が重い方へ」：続ける<br>「はじめての方へ」：見直す</div>
+          </div></div>
+        </div>
+        <div class="rp-col rv">
+          <span class="when">毎月25日</span>
+          <h3>数字と改善案のご報告</h3>
+          <div class="rp-ph"><div class="tk-bar"><i>S</i>しっとる お知らせ<span>見本</span></div><div class="tk-log">
+            <div class="tk-b sys">25日</div>
+            <div class="tk-b">お世話になっております。
+11/25〜12/24のご報告です。
+
+・友だち追加が、前の期間の31人から44人に増えました。
+・友だちが212人いますが、この期間は一斉配信もステップ配信も送っていませんでした。
+
+改善のご提案
+・月に1回、空き状況やお知らせを一斉配信で送る
+・友だち追加のあとに届く最初のあいさつに、登録リンクを押していただく一言を入れる
+
+この報告はAIの下書きを担当が確認してお送りしています。
+よろしくお願いいたします。</div>
+          </div></div>
+        </div>
+      </div>
+      <p class="note" style="margin-top:14px">文面と画面は見本です（店名・数字は架空で、画面は簡略にしています）。対象は、マカセル・Keiro・サロンカルテ・LP制作をご契約中のお客様です。毎月25日のご報告は、数字から選んだ改善点を文章にまとめ、担当が確認してからお送りします。Threads Studio は、毎朝、前日の投稿の数が公式LINEに届きます。</p>
     </div>
   </section>
 
