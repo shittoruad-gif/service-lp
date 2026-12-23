@@ -589,6 +589,9 @@ table.sttbl .st{display:inline-block;font-family:var(--f-num);font-weight:800;fo
 .tk-row .tk-card{min-width:190px;max-width:190px}
 .tk-th{display:flex;gap:5px;align-self:flex-end}
 .tk-th i{width:62px;height:84px;border-radius:9px;background:linear-gradient(160deg,#4EA3A7,#12858A);display:grid;place-items:center;color:#fff;font-style:normal;font-size:11px;font-weight:700}
+.tk-th img{width:66px;height:66px;border-radius:9px;object-fit:cover;display:block}
+.tk-vid2 video,.tk-igad .im video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:#0F2636}
+.tk-vid2.real{width:186px}
 .tk-vid{align-self:flex-start;width:150px;aspect-ratio:9/16;border-radius:12px;background:linear-gradient(170deg,#143A44,#12858A);color:#fff;display:grid;place-items:center;text-align:center;font-size:12px;font-weight:700;padding:10px;position:relative}
 .tk-vid::before{content:"";width:0;height:0;border-left:20px solid #fff;border-block:12px solid transparent;position:absolute;top:calc(50% - 34px)}
 .tk-q{display:flex;gap:6px;overflow-x:auto;padding:7px 8px;background:rgba(255,255,255,.55);min-height:54px;align-items:center}
@@ -1061,7 +1064,7 @@ table.sttbl .st{display:inline-block;font-family:var(--f-num);font-weight:800;fo
         <details><summary>ひとつだけ申し込むこともできますか？</summary><p>できます。どのサービスも単体でご利用いただけます。あとから組み合わせることもできます。</p></details>
         <details><summary>どんな業種で使えますか？</summary><p>Threads Studio・マカセル・LP制作・Keiro・口コミ作成アプリは、飲食店・美容室・治療院・教室・ジム・小売・EC・士業・不動産など、業種を問わずお使いいただけます。サロンカルテ（予約）は予約制のお店向け、交通事故コンサルティングと月刊 HANDS NOTE は治療院向けです。「うちの業種だとどう使う？」も無料相談でお答えします。</p></details>
         <details><summary>パソコンが苦手です。使いこなせますか？</summary><p>Threads Studio は公式LINEの中だけで操作が終わります。アカウントの準備や初回の設定は、こちらで代わりに行うか、Zoomで一緒に進めます。</p></details>
-        <details><summary>契約期間の縛りや、解約の条件は？</summary><p>サービスごとに異なります。Threads Studio・Keiro は契約期間の縛りがありません。マカセルは最低6か月、LP制作は12か月、サロンカルテは最低6ヶ月のご契約です。くわしくは各サービスのページをご覧ください。</p></details>
+        <details><summary>契約期間の縛りや、解約の条件は？</summary><p>サービスごとに異なります。Threads Studio は契約期間の縛りがありません。Keiro は「Keiroではじめる」が最低6か月、「LINE構築を頼む」は最低期間なしです。マカセルは最低6か月、LP制作は12か月、サロンカルテは最低6ヶ月のご契約です。くわしくは各サービスのページをご覧ください。</p></details>
         <details><summary>月額以外にかかる費用はありますか？</summary><p>広告費（Meta社へ直接お支払い）、LINE公式アカウントの月額・配信料金（LINEヤフー社へお支払い）、独自ドメインなどの実費は別途かかります。無料相談で総額をご案内します。</p></details>
         <details><summary>成果は保証されますか？</summary><p>集客の成果をお約束することはできません。そのかわり、どこで止まっているかを数字で見えるようにし、効いていないところを一緒に直していきます。</p></details>
       </div>
@@ -1182,14 +1185,14 @@ var S=[
  tl:'どの宣伝が効いたか、もう迷わない。公式LINEを“集客の道具”に。',
  one:'広告・チラシ・SNSごとに専用のリンクやQRを用意し、友だち追加のきっかけを記録します。登録後は「はじめて／2回目以上」を自動で振り分け、ステップ配信やリマインダで案内を続けます。公式LINEがない方は、開設から作ります。',
  target:'飲食・美容・治療院・教室・小売・サービス業など、業種を問わず',
- from:9800,fromLabel:'9,800',unit:'円/月',tags:['14日間無料','縛りなし'],
+ from:9800,fromLabel:'9,800',unit:'円/月',tags:['LINE構築代0円','修正 月3回まで無料'],
  pains:['広告・チラシの、どれが効いたのか分からない','公式LINEを作ったが、あいさつ文のまま','新規は来るが、リピートにつながらない'],
  flow:[['you','広告・チラシ・SNSごとに専用リンク（QR）を発行して貼るだけ'],['we','友だち追加を経路ごとに自動で記録し、「どこから来たか」を見える化します'],['we','追加直後からステップ配信で自動フォロー。はじめて／2回目以上も自動で振り分けます'],['we','友だち追加をMeta広告に知らせ、来てくれそうな方に届きやすくします'],['you','画面で「効いた経路」を確かめ、そこに予算を集中します']],
  outs:['経路別の友だち追加・ブロック率・獲得単価の画面','ステップ配信・一斉配信・自動応答（上限なし）','リッチメニュー・クーポン・誕生日配信・スタンプカード','来店カード（受付のQRで来店ポイント）','受信箱（返信案つき）・リマインダ・回答フォーム'],
- plans:[{n:'Keiro プロ',p:'9,800',u:'円/月',rec:1,f:['計測・配信 上限なし','会話ボット・Meta広告への成果連携','受信箱・リマインダ・フォーム','詳しい分析・CSV出力']},{n:'公式LINE 制作パック',p:'16,500',u:'円（初回）',f:['公式LINEの開設・初期構築こみ','リッチメニューのデザイン・設定','あいさつ・応答メッセージ','プロ30日間無料つき']}],
- terms:[['無料お試し','アプリのみ14日・制作パック30日'],['縛り','なし（翌月から料金なし）'],['LINE料金','月200通まで無料〜（LINEヤフー社へ）']],
- res:[['3倍','Keiroを導入したケーキ店で、クリスマスケーキの予約の数が、例年の同じ時期とくらべて3倍になりました'],['121回','LINEのクーポンが使われた回数'],['約4割','導入店舗のネット予約のうち、公式LINE経由の割合（31件中13件・2026年8月29日〜11月7日）']],  faq:[['公式LINEを持っていなくても使えますか？','公式LINE制作パック（16,500円）で、作成から運用開始まで一括で行います。プロプラン30日間無料がつきます。'],['設定は難しくないですか？','画面の案内どおりにコピーして貼るだけで、合わせて30分〜1時間ほどです。ホームページのURLから初期設定を自動で組み立てる機能もあります。'],['あとから文面を直したい','公式LINEのトークでご依頼いただけます（納品後の修正は1,100円〜）。']],
- cta:['14日間無料で始める','https://keiro.s-toru.com'],lp:'https://keiro.s-toru.com',video:'https://www.youtube.com/watch?v=1mLBERCa5Lk',doc:'keiro',pair:['threads','makaseru']},
+ plans:[{n:'Keiroではじめる',p:'9,800',u:'円/月',rec:1,f:['公式LINEの構築代 0円','計測・配信 上限なし','会話ボット・広告への成果連携・受信箱・フォーム','納品後の修正 月3回まで無料','最低6か月のご利用']},{n:'LINE構築を頼む',p:'16,500',u:'円（初回）',f:['公式LINEの開設・初期構築こみ','リッチメニュー・あいさつ・応答メッセージ','Keiro 30日間無料つき（31日目から月9,800円）','最低期間なし','納品後の修正は有料（月額の開始後は月3回まで無料）']}],
+ terms:[['Keiroではじめる','最低6か月（以後1か月ごと）'],['LINE構築を頼む','30日無料・最低期間なし'],['LINE料金','月200通まで無料〜（LINEヤフー社へ）']],
+ res:[['3倍','Keiroを導入したケーキ店で、クリスマスケーキの予約の数が、例年の同じ時期とくらべて3倍になりました'],['121回','LINEのクーポンが使われた回数'],['約4割','導入店舗のネット予約のうち、公式LINE経由の割合（31件中13件・2026年8月29日〜11月7日）']],  faq:[['公式LINEを持っていなくても使えますか？','はい。公式LINEの開設と初期構築は、こちらで行います。「Keiroではじめる」（月9,800円・最低6か月）なら構築代は0円です。「LINE構築を頼む」（初回16,500円）なら、Keiroが30日間無料でつき、31日目から月9,800円で続きます。30日以内に解約されれば、月額はかかりません。'],['設定は難しくないですか？','画面の案内どおりにコピーして貼るだけで、合わせて30分〜1時間ほどです。ホームページのURLから初期設定を自動で組み立てる機能もあります。'],['あとから文面を直したい','公式LINEのトークでご依頼いただけます。月9,800円のお支払いが始まっているお店は、月3回まで無料です。「LINE構築を頼む」の無料期間中と、月4回目からは有料です（1回のご依頼につき3,300円〜）。']],
+ cta:['Keiroを申し込む','https://keiro.s-toru.com/signup'],lp:'https://keiro.s-toru.com',video:'https://www.youtube.com/watch?v=1mLBERCa5Lk',doc:'keiro',pair:['threads','makaseru']},
 
 {id:'salonkarte',stage:5,name:'サロンカルテ',status:'live',
  tl:'アプリ不要・ログイン不要。予約・カルテ・回数券・顧客台帳をひとつに。',
@@ -1329,7 +1332,7 @@ function renderDetail(s){
  if(s.res){h+='<section class="d-sec"><h2>実績</h2><div class="res">'+s.res.map(function(r){return '<div class="stat"><div class="v n" style="font-size:30px">'+r[0]+'</div><p>'+r[1]+'</p></div>'}).join('')+'</div><p class="note">一部のお店の実測例で、同じ結果をお約束するものではありません。</p></section>'}
  h+='<section class="d-sec"><h2>料金</h2>'+(s.plans.length?'<div class="plans">'+s.plans.map(function(p){return '<div class="plan'+(p.rec?' rec':'')+'"><h3>'+p.n+'</h3><div class="p n">'+p.p+'<small>'+p.u+'</small></div><ul>'+p.f.map(function(f){return '<li>'+esc(f)+'</li>'}).join('')+'</ul></div>'}).join('')+'</div>':'<p class="muted">価格は正式リリース時に確定します。無料サンプル（19ページ）はいまお渡しできます。</p>')+
  '<ul class="terms">'+s.terms.map(function(t){return '<li><b>'+t[0]+'</b>'+esc(t[1])+'</li>'}).join('')+'</ul>'+
- (s.id==='jiko'?'<p class="note">コンサル料金は税別、そのほかは税込です。</p>':'<p class="note">表示は税込です（2026年11月6日時点）。</p>')+'</section>'+
+ (s.id==='jiko'?'<p class="note">コンサル料金は税別、そのほかは税込です。</p>':'<p class="note">表示は税込です（'+(s.id==='keiro'?'2026年12月23日':'2026年11月6日')+'時点）。</p>')+'</section>'+
  '<section class="d-sec"><h2>よくあるご質問</h2><div class="faq">'+s.faq.map(function(q){return '<details><summary>'+esc(q[0])+'</summary><p>'+esc(q[1])+'</p></details>'}).join('')+'</div></section>'+
  '<section class="d-sec"><h2>もっと知りたい方へ</h2><div class="links">'+
   (s.lp?'<a href="'+s.lp+'" target="_blank" rel="noopener">サービス紹介ページ</a>':'')+
@@ -1437,7 +1440,8 @@ function mountDemo(box,id){
 function mountDemos(root){Array.prototype.slice.call(root.querySelectorAll('.tk-mount')).forEach(function(b){mountDemo(b,b.getAttribute('data-demo'))})}
 
 DEMO.makaseru=(function(){
- var STORE='見本の整体院';
+ var STORE='金光店 整体';
+ function vid(n,ctl){var v=document.createElement('video');v.src='assets/mk-video-'+n+'.mp4';v.poster='assets/mk-video-'+n+'.jpg';v.muted=true;v.loop=true;v.autoplay=true;v.playsInline=true;v.setAttribute('playsinline','');v.setAttribute('muted','');v.preload='metadata';if(ctl)v.controls=true;return v}
  return {title:'マカセル',avatar:'M',cols:3,tabH:12.4,tries:['vmake','rp','shoot'],
   hello:'マカセルの公式LINEです。下のメニューから、やりたいことを選んでください。',
   about:'メニューは「つくる」と「見る・管理」の2枚で、合わせて18のボタンがあります。広告づくり、できた案の確認と承認、規約チェック、残りの本数、店舗の設定、質問・連絡まで、公式LINEの中で済みます。',
@@ -1450,19 +1454,19 @@ DEMO.makaseru=(function(){
    vmake:function(u){
     u.bot(STORE+'の動画を作ります。\nお店の動画か写真を、2〜6本このトークに送ってください（動画は1本3秒以上。写真と動画はどちらか一方）。\n送り終わったら「作る」を押してください。');
     u.quick([['写真を3枚送る（体験）',function(){
-     var th=u.el('div','tk-th');['施術','店内','外観'].forEach(function(t){th.appendChild(u.el('i',null,t))});u.add(th);
+     var th=u.el('div','tk-th');[['1','施術の写真'],['2','施術の写真'],['3','入口の写真']].forEach(function(t){var im=document.createElement('img');im.src='assets/mk-src-'+t[0]+'.jpg';im.alt=t[1];im.loading='lazy';th.appendChild(im)});u.add(th);
      u.later(function(){u.bot('3本受け取りました。続けて送るか、「作る」を押してください。');
       u.quick([['作る',function(){u.me('作る');u.later(function(){
        u.bot(STORE+'のテロップ案が3つできました。横に動かして見比べ、作りたい案のボタンを押してください。');
        var row=u.el('div','tk-row');
-       [['朝起きると首が重い方へ','首・肩・背中をまとめてほぐす60分'],['デスクワークの肩こりに','国家資格者が、原因から説明します'],['はじめての方へ','初回は、お話を聞く時間を長めに']].forEach(function(c){
+       [['体の重さを我慢していませんか','手技でていねいにほぐします',1,'0:20'],['金光店で体の歪みが気になる方へ','一人ひとりに寄り添う施術',2,'0:20'],['あなたの体に寄り添う整体','はじめての方へ。まずはご要望をじっくりお聞きします',3,'0:24']].forEach(function(c){
         var card=u.el('div','tk-card');card.appendChild(u.el('b',null,c[0]));card.appendChild(u.el('small',null,c[1]));
         u.btn(card,'この案で作る',true,function(){u.lock(row);u.me('この案で作る');
          u.later(function(){u.bot('いま作っています。できあがるまで少しお待ちください。');u.later(function(){
-          var vd=u.el('div','tk-vid2');vd.appendChild(u.el('span','tp',c[0]));vd.appendChild(u.el('span','pl','▶'));vd.appendChild(u.el('span','sb',c[1]));vd.appendChild(u.el('span','du','0:15'));u.add(vd);
-          var r=u.el('div','tk-card');r.appendChild(u.el('b',null,STORE+'の動画ができました'));r.appendChild(u.el('small',null,'見出し：'+c[0]));r.appendChild(u.el('small',null,'音楽：明るめ'));
+          var vd=u.el('div','tk-vid2 real');vd.appendChild(vid(c[2],true));u.add(vd);u.sys('自社の整体院で、マカセルが実際に作った動画です（'+c[3]+'・動画を押すと音も出せます）');
+          var r=u.el('div','tk-card');r.appendChild(u.el('b',null,STORE+'の動画ができました'));r.appendChild(u.el('small',null,'見出し：'+c[0]));
           function end(label,say,res,pr){u.btn(r,label,pr,function(){u.lock(r);u.me(say);u.later(function(){u.sys(res);u.sys('体験はここまでです。ほかのボタンも押してみてください')})})}
-          u.btn(r,'承認して素材を受け取る',true,function(){u.lock(r);u.me('承認します');u.later(function(){u.sys('広告として出ると、Instagramではこう見えます');var ad=u.el('div','tk-igad'),hd=u.el('div','h');hd.appendChild(u.el('i',null,'見'));var nm=u.el('div');nm.appendChild(u.el('b',null,'mihon_seitai'));nm.appendChild(u.el('small',null,'広告'));hd.appendChild(nm);ad.appendChild(hd);var im=u.el('div','im');im.appendChild(u.el('span','tp',c[0]));im.appendChild(u.el('span','pl','▶'));ad.appendChild(im);ad.appendChild(u.el('div','cta','詳しくはこちら　›'));ad.appendChild(u.el('p',null,c[1]+'。まずは公式LINEでご相談ください。'));u.add(ad);u.sys('体験はここまでです。ほかのボタンも押してみてください')},600)});
+          u.btn(r,'承認して素材を受け取る',true,function(){u.lock(r);u.me('承認します');u.later(function(){u.sys('広告として出ると、Instagramではこう見えます');var ad=u.el('div','tk-igad'),hd=u.el('div','h');hd.appendChild(u.el('i',null,'金'));var nm=u.el('div');nm.appendChild(u.el('b',null,STORE));nm.appendChild(u.el('small',null,'広告'));hd.appendChild(nm);ad.appendChild(hd);var im=u.el('div','im');im.appendChild(vid(c[2],false));ad.appendChild(im);ad.appendChild(u.el('div','cta','詳しくはこちら　›'));ad.appendChild(u.el('p',null,c[0]+'。'+c[1]+'。ご予約は公式LINEからどうぞ。'));u.add(ad);u.sys('体験はここまでです。ほかのボタンも押してみてください')},600)});
           end('Instagramに投稿する','Instagramに投稿する','実際は、日時を選んでInstagramへ投稿できます');
           end('音楽を変える','音楽を変えたいです','実際は、音楽を選び直して作り直せます');
           end('別の案で作る','別の案で作る','実際は、ほかのテロップ案で作り直せます');
@@ -1476,7 +1480,7 @@ DEMO.makaseru=(function(){
     var P=[['今週',['3,480','96','2.76','22','2,112','2']],['先週',['8,920','231','2.59','19','4,389','5']],['今月',['31,400','802','2.55','20','16,040','17']],['先月',['28,150','655','2.33','24','15,720','13']]];
     function qs(){return P.map(function(x){return [x[0]+'の成果',function(){show(x)}]})}
     function show(p){u.me(p[0]+'の成果');u.later(function(){var v=p[1];
-     u.bot(p[0]+'の成果\n\n表示回数：'+v[0]+'回\nクリック：'+v[1]+'回（クリック率 '+v[2]+'%）\nクリック単価：'+v[3]+'円\n広告費：'+v[4]+'円\n予約・問い合わせ：'+v[5]+'件\n\n良かった広告：「朝起きると首が重い方へ」\n見直したい広告：「はじめての方へ」\n\n改善の提案\n・反応の良い「首」の広告を続け、動画をもう1本足しましょう');
+     u.bot(p[0]+'の成果\n\n表示回数：'+v[0]+'回\nクリック：'+v[1]+'回（クリック率 '+v[2]+'%）\nクリック単価：'+v[3]+'円\n広告費：'+v[4]+'円\n予約・問い合わせ：'+v[5]+'件\n\n良かった広告：「体の重さを我慢していませんか」\n見直したい広告：「あなたの体に寄り添う整体」\n\n改善の提案\n・反応の良い「体の重さ」の広告を続け、動画をもう1本足しましょう');
      u.sys('数字は見本です');u.quick(qs())},600)}
     u.quick(qs());
    },
@@ -1693,7 +1697,7 @@ var SIM=[
  {id:'threads',opts:[['プロ',9800],['ビジネス',29800]],hint:'7日間無料・縛りなし'},
  {id:'makaseru',opts:[['ライト',19800],['プロ',33000],['ビジネス',49500]],hint:'7日間無料・最低6か月・広告費は別途'},
  {id:'lp',opts:[['1ページ',14300]],hint:'初期費用0円・12か月契約'},
- {id:'keiro',opts:[['プロのみ（公式LINEあり）',9800,0,0],['プロ＋公式LINE制作',9800,0,16500]],hint:'14日間無料・縛りなし'},
+ {id:'keiro',opts:[['Keiroではじめる',9800,0,0],['LINE構築を頼む',9800,0,16500]],hint:'Keiroではじめる：構築代0円・最低6か月／LINE構築を頼む：30日無料・最低期間なし'},
  {id:'salonkarte',opts:[['1店舗',19800,0,98000],['3店舗まで',39800,0,98000],['5店舗〜',79800,0,98000]],hint:'初期費用は98,000円〜（店舗数・移行量で変動）'},
  {id:'kuchikomi',opts:[['1店舗',4980,0,33000],['2店舗',7960,0,33000],['3店舗',10940,0,33000]],hint:'初期構築 33,000円'},
  {id:'salonos',opts:[['サロンOS',81000]],hint:'選ぶと、上のサービスはすべて含まれます'}
