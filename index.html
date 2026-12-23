@@ -533,13 +533,81 @@ footer{padding-block:40px 32px;font-size:13px;color:var(--sub);border-top:1px so
 .v-dark .stat .v small{color:#fff}
 .v-dark .stat p{color:#B9CCD3}
 .v-dark .v-cta-band{margin-top:26px}
+
+/* ===== 強み（帯・6枚） ===== */
+.st-strip{background:var(--ink);color:#E6EFF2;padding-block:18px}
+:root[data-theme="dark"] .st-strip{background:#06141F}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .st-strip{background:#06141F}}
+.st-strip ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 22px}
+@media (max-width:900px){.st-strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.st-strip li{display:grid;gap:2px;font-size:13px;line-height:1.6;color:#B9CCD3;border-left:3px solid #EF8A2F;padding-left:12px}
+.st-strip b{font-family:var(--f-display);font-size:15.5px;color:#fff}
+.st-strip a{color:#7FD0D3;font-size:13px;font-weight:700}
+.reasons.six{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:980px){.reasons.six{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.reasons.six{grid-template-columns:1fr}}
+.reason .no{font-family:var(--f-num);font-weight:800;font-size:13px;letter-spacing:.12em;color:var(--amber-text)}
+.reason .proof{font-size:13px;color:var(--ink);background:var(--soft);border-radius:10px;padding:8px 10px;line-height:1.65}
+.reason .proof b{color:var(--blue)}
+.cmp-wrap{overflow-x:auto;margin-top:26px;border:1px solid var(--line);border-radius:18px;background:var(--bg)}
+table.cmp{width:100%;min-width:640px;border-collapse:collapse;font-size:14px;line-height:1.65}
+table.cmp th,table.cmp td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
+table.cmp thead th{font-family:var(--f-display);font-size:13.5px;color:var(--sub);white-space:nowrap}
+table.cmp thead th.us,table.cmp td.us{background:var(--soft);color:var(--ink);font-weight:700}
+table.cmp tbody th{font-family:var(--f-display);white-space:nowrap}
+table.cmp td{color:var(--sub)}
+#hayamiTable td:first-child,#hayamiTable td:nth-child(4){white-space:nowrap;color:var(--ink)}
+table.cmp a{font-weight:700}
+table.cmp .yen{font-family:var(--f-num);font-weight:800;font-size:17px;color:var(--ink);white-space:nowrap}
+table.cmp .st{display:inline-block;font-family:var(--f-num);font-weight:800;font-size:12px;color:var(--amber-text);margin-right:6px}
+
+/* ===== 公式LINEの体験 ===== */
+.tk-grid{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:36px;align-items:start}
+@media (max-width:920px){.tk-grid{grid-template-columns:1fr}}
+.tk-txt{display:grid;gap:14px;min-width:0}
+.tk-txt ol{margin:0;padding-left:1.3em;display:grid;gap:8px}
+.tk-try{display:flex;flex-wrap:wrap;gap:8px}
+.tk-try button{font:inherit;font-size:14px;font-weight:700;cursor:pointer;border:1.5px solid var(--blue);background:var(--surface);color:var(--blue);border-radius:999px;padding:8px 16px;min-height:44px}
+.tk-try button:hover{background:var(--soft)}
+.tk-phone{width:100%;max-width:380px;margin:0 auto;border:8px solid #0F2636;border-radius:34px;background:#8CABD9;overflow:hidden;box-shadow:var(--shadow);display:grid;grid-template-rows:auto 1fr auto auto}
+.tk-bar{background:#0F2636;color:#fff;font-family:var(--f-display);font-weight:700;font-size:15px;padding:10px 14px;display:flex;align-items:center;gap:8px}
+.tk-bar i{width:26px;height:26px;border-radius:50%;background:#1D6B57;display:grid;place-items:center;font-style:normal;font-size:12px}
+.tk-bar span{margin-left:auto;font-size:11px;font-weight:700;background:#EF8A2F;color:#0F2636;border-radius:999px;padding:2px 9px}
+.tk-log{height:330px;overflow-y:auto;padding:12px 10px;display:flex;flex-direction:column;gap:8px;font-size:13.5px;line-height:1.6;color:#0F2636;overscroll-behavior:contain}
+.tk-b{max-width:86%;background:#fff;border-radius:16px 16px 16px 4px;padding:8px 11px;white-space:pre-line;align-self:flex-start;word-break:break-word}
+.tk-b.me{background:#8DE055;border-radius:16px 16px 4px 16px;align-self:flex-end}
+.tk-b.sys{align-self:center;background:rgba(15,38,54,.28);color:#fff;font-size:11.5px;border-radius:999px;padding:3px 12px;max-width:96%;text-align:center}
+.tk-card{background:#fff;border-radius:14px;padding:11px;display:grid;gap:7px;max-width:86%;align-self:flex-start}
+.tk-card b{font-size:14px}
+.tk-card small{color:#555;font-size:12.5px}
+.tk-card button,.tk-q button{font:inherit;font-size:13px;font-weight:700;cursor:pointer;border-radius:9px;min-height:40px;border:0;padding:6px 10px;background:#E9EEF0;color:#0F2636}
+.tk-card button.p{background:#1D6B57;color:#fff}
+.tk-card button:disabled,.tk-q button:disabled{opacity:.5;cursor:default}
+.tk-row{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;align-self:stretch}
+.tk-row .tk-card{min-width:190px;max-width:190px}
+.tk-th{display:flex;gap:5px;align-self:flex-end}
+.tk-th i{width:62px;height:84px;border-radius:9px;background:linear-gradient(160deg,#4EA3A7,#12858A);display:grid;place-items:center;color:#fff;font-style:normal;font-size:11px;font-weight:700}
+.tk-vid{align-self:flex-start;width:150px;aspect-ratio:9/16;border-radius:12px;background:linear-gradient(170deg,#143A44,#12858A);color:#fff;display:grid;place-items:center;text-align:center;font-size:12px;font-weight:700;padding:10px;position:relative}
+.tk-vid::before{content:"";width:0;height:0;border-left:20px solid #fff;border-block:12px solid transparent;position:absolute;top:calc(50% - 34px)}
+.tk-q{display:flex;gap:6px;overflow-x:auto;padding:7px 8px;background:rgba(255,255,255,.55);min-height:54px;align-items:center}
+.tk-q:empty{display:none}
+.tk-q button{white-space:nowrap;border-radius:999px;background:#fff;border:1.5px solid #1D6B57;color:#1D6B57;padding:6px 14px}
+.tk-menu{position:relative;line-height:0;background:#12352F}
+.tk-menu img{width:100%;height:auto;display:block}
+.tk-menu button{position:absolute;background:transparent;border:0;cursor:pointer;padding:0;border-radius:10px}
+.tk-menu button:hover{background:rgba(255,255,255,.14)}
+.tk-menu button:focus-visible{outline:3px solid #EF8A2F;outline-offset:-3px}
+.tk-note{font-size:12.5px;color:var(--sub);margin-top:10px}
 </style>
 
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#top"><img src="assets/logo.png" alt=""><div><b>しっとる</b><span>店舗の集客パートナー</span></div></a>
     <nav aria-label="ページ内">
+      <a href="#why">強み</a>
       <a href="#services">サービス</a>
+      <a href="#taiken">体験</a>
       <a href="#results">実績</a>
       <a href="#diagnose">1分診断</a>
       <a href="#price">料金</a>
@@ -574,6 +642,18 @@ footer{padding-block:40px 32px;font-size:13px;color:var(--sub);border-top:1px so
     </div>
     <div class="v-marquee" aria-label="対応業種"><div class="v-mq-in"><span>飲食店・カフェ</span><span>美容室・ネイル・エステ</span><span>整骨院・整体院・鍼灸院</span><span>ジム・ヨガ・スタジオ</span><span>教室・スクール・塾</span><span>小売・物販・EC</span><span>士業・不動産・住宅</span><span>出張・訪問サービス</span><span aria-hidden="true">飲食店・カフェ</span><span aria-hidden="true">美容室・ネイル・エステ</span><span aria-hidden="true">整骨院・整体院・鍼灸院</span><span aria-hidden="true">ジム・ヨガ・スタジオ</span><span aria-hidden="true">教室・スクール・塾</span><span aria-hidden="true">小売・物販・EC</span><span aria-hidden="true">士業・不動産・住宅</span><span aria-hidden="true">出張・訪問サービス</span></div></div>
   </section>
+
+  <!-- 強みの帯 -->
+  <div class="st-strip" aria-label="しっとるの強み">
+    <div class="wrap">
+      <ul>
+        <li><b>100店舗以上の広告運用</b>現場で効いたやり方だけを仕組みに</li>
+        <li><b>仕組みはすべて自社開発</b>不便の声が届けば、自社で直せます</li>
+        <li><b>公式LINEだけで操作</b>投稿の承認も、広告の動画づくりも</li>
+        <li><b>入口から口コミまで1社で</b>数字がつながり、止まっている所が分かる <a href="#why">強みをくわしく</a></li>
+      </ul>
+    </div>
+  </div>
 
   <!-- 2 悩みの共感 -->
   <section class="sec" id="pains">
@@ -623,6 +703,38 @@ footer{padding-block:40px 32px;font-size:13px;color:var(--sub);border-top:1px so
     </div>
   </section>
 
+  <!-- 7 特徴 -->
+  <section class="sec band" id="why">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <p class="eyebrow">しっとるの強み</p>
+        <h2>机の上で作った道具は、ひとつもありません</h2>
+        <p>広告運用の現場で「これが無いと困る」と分かったものを、自社で作り、自社で直し続けています。6つの強みを、根拠と一緒にご紹介します。</p>
+      </div>
+      <div class="reasons six">
+        <div class="reason rv"><span class="no">強み 1</span><h3>100店舗以上の広告運用から生まれた仕組み</h3><p>飲食・美容・治療院・ジム・教室など、100店舗以上の広告を運用してきた中で「本当に効いたやり方」だけを、仕組みにしています。</p><p class="proof"><b>根拠</b>　マカセルで作った広告のクリック単価は、手作業の広告の約1/3（平均約57円→約18円）。</p></div>
+        <div class="reason rv"><span class="no">強み 2</span><h3>仕組みはすべて自社開発。だから、すぐ直せる</h3><p>投稿・広告・公式LINE・予約・口コミの仕組みを、すべて自社で作っています。お店から不便の声が届けば、外の会社を待たずに自社で直します。直しの反映は、お店が使っていない夜間に行います。</p><p class="proof"><b>根拠</b>　自社の店舗でも同じ仕組みを使い、気づいた所を直しています。</p></div>
+        <div class="reason rv"><span class="no">強み 3</span><h3>公式LINEだけで操作できる</h3><p>新しいアプリを覚える必要はありません。Threads Studio の投稿の確認・承認も、マカセルの動画づくり・成果の確認も、いつもの公式LINEのボタンから行えます。</p><p class="proof"><b>体験</b>　<a href="#taiken">マカセルの公式LINEを、このページで試せます</a></p></div>
+        <div class="reason rv"><span class="no">強み 4</span><h3>入口から口コミまで、1本の線でつながる</h3><p>投稿や広告で知ってもらい、ページで伝え、公式LINEでつながり、予約・口コミへ。6つの場面を同じ会社が受け持つので、どこで止まっているかが数字で分かります。</p><p class="proof"><b>根拠</b>　導入店舗のネット予約のうち、約4割が公式LINE経由（31件中13件）と分かりました。</p></div>
+        <div class="reason rv"><span class="no">強み 5</span><h3>出して終わりにしない</h3><p>ご契約中のサービスの数字は、週ごとに画面で見られます。広告は毎週月曜の朝に成績と「次にどうするか」が届き、毎月25日には数字と改善案をご報告します。</p><p class="proof"><b>根拠</b>　Threads Studio は、投稿が出た日数が30日中29日（平均）。忙しい日も止まりません。</p></div>
+        <div class="reason rv"><span class="no">強み 6</span><h3>ルールに配慮した作り</h3><p>広告は、使えない言葉を出す前に確認する「規約チェック」つき。投稿はお店の事実をもとに作ります。口コミは、投稿するかどうかをお客様ご本人が決める作りです。</p><p class="proof"><b>安心</b>　ひとつから始められ、料金はこのページですべて公開しています。</p></div>
+      </div>
+      <div class="cmp-wrap rv">
+        <table class="cmp">
+          <caption class="sr" style="position:absolute;left:-9999px">集客の進め方のちがい</caption>
+          <thead><tr><th scope="col">くらべる点</th><th scope="col">自分で全部やる</th><th scope="col">場面ごとに別の会社へ頼む</th><th scope="col" class="us">しっとる</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">お店の手間</th><td>投稿・広告・予約対応を、営業の合間に自分で</td><td>会社ごとに打ち合わせと連絡が必要</td><td class="us">窓口はひとつ。ふだんの操作は公式LINEから</td></tr>
+            <tr><th scope="row">数字のつながり</th><td>道具ごとにばらばら</td><td>会社ごとに数字が切れる</td><td class="us">入口から予約・口コミまで、同じ線の上で見られる</td></tr>
+            <tr><th scope="row">直したいとき</th><td>自分で調べて直す</td><td>会社ごとに依頼し、返事を待つ</td><td class="us">自社開発なので、自社で直せる</td></tr>
+            <tr><th scope="row">始め方</th><td>すべて自分で準備</td><td>会社ごとに契約</td><td class="us">ひとつから。あとから組み合わせられる</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note" style="margin-top:10px">表は一般的な進め方とのちがいをまとめたものです。数字は一部のお店の実測例で、同じ結果をお約束するものではありません。</p>
+    </div>
+  </section>
+
   <!-- 5 解決策 -->
   <section class="sec band" id="services">
     <div class="wrap">
@@ -637,6 +749,56 @@ footer{padding-block:40px 32px;font-size:13px;color:var(--sub);border-top:1px so
         <h3>そのほかのサービス</h3>
         <div class="cards" id="otherList"></div>
       </div>
+    </div>
+  </section>
+
+  <!-- 体験 -->
+  <section class="sec" id="taiken">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <p class="eyebrow">さわって分かる</p>
+        <h2>マカセルは、公式LINEだけで操作できます</h2>
+        <p>下の画面は、マカセルの公式LINEと同じメニューです。ボタンを押すと、実際と同じ流れで返事が返ってきます。</p>
+      </div>
+      <div class="tk-grid">
+        <div class="tk-txt rv">
+          <h3>まずは、この3つを押してみてください</h3>
+          <div class="tk-try">
+            <button type="button" data-tk="vmake">動画をつくる</button>
+            <button type="button" data-tk="rp">成果を見る</button>
+            <button type="button" data-tk="shoot">撮り方</button>
+          </div>
+          <ol>
+            <li><b>動画をつくる</b>：お店の写真か動画を2〜6本送ると、テロップの案が届きます。選ぶだけで縦型の動画ができ、そのまま承認やInstagramへの投稿に進めます。</li>
+            <li><b>成果</b>：今週・先週・今月・先月の広告の数字と、改善の提案が届きます。</li>
+            <li><b>撮り方</b>：何をどう撮ればいいかが、その場で届きます。</li>
+          </ol>
+          <p>メニューは「つくる」と「見る・管理」の2枚で、合わせて18のボタンがあります。広告づくり、できた案の確認と承認、規約チェック、残りの本数、店舗の設定、質問・連絡まで、公式LINEの中で済みます。</p>
+          <p><a class="btn main arrow" href="#makaseru">マカセルをくわしく見る</a></p>
+        </div>
+        <div class="rv">
+          <div class="tk-phone" id="tkPhone">
+            <div class="tk-bar"><i>M</i>マカセル<span>体験用の見本</span></div>
+            <div class="tk-log" id="tkLog" role="log" aria-live="polite" aria-label="公式LINEの体験の画面"></div>
+            <div class="tk-q" id="tkQ"></div>
+            <div class="tk-menu" id="tkMenu"><img id="tkImg" src="assets/mk-line-make.jpg" alt="マカセルの公式LINEのメニュー" width="1100" height="742" loading="lazy"></div>
+          </div>
+          <p class="tk-note">体験用の見本です。メニューは実際の画像、店名・数字・動画は見本で、文面は一部を短くしています。ここで押した内容は、どこにも送られません。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 早見表 -->
+  <section class="sec band" id="hayami">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <p class="eyebrow">サービス早見表</p>
+        <h2>何を・いくらで・どんな条件で。ひと目で分かります</h2>
+        <p>サービス名を押すと、画面・使い方の流れ・料金・よくあるご質問をまとめたページが開きます。料金は税込です。</p>
+      </div>
+      <div class="cmp-wrap rv" style="margin-top:0"><table class="cmp" id="hayamiTable"></table></div>
+      <p class="note" style="margin-top:10px">広告費、LINE公式アカウントの料金などの実費は別途かかります。組み合わせたときの合計は、<a href="#price">料金シミュレーター</a>で出せます。</p>
     </div>
   </section>
 
@@ -659,21 +821,6 @@ footer{padding-block:40px 32px;font-size:13px;color:var(--sub);border-top:1px so
       <div class="v-cta-band rv">
         <p><b>どれが自分のお店に合うか、1分で分かります。</b>3つの質問に答えるだけ。答えはどこにも送られません。</p>
         <a class="btn main arrow" href="#diagnose">1分診断をする</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 7 特徴 -->
-  <section class="sec band" id="why">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <p class="eyebrow">しっとるが選ばれる理由</p>
-        <h2>机の上で作った道具は、ひとつもありません</h2>
-      </div>
-      <div class="reasons">
-        <div class="reason rv"><div class="big n">100<small>店舗以上</small></div><h3>広告運用の現場から生まれた仕組み</h3><p>飲食・美容・治療院・ジム・教室など、100店舗以上の広告を運用してきた中で「本当に効いたやり方」だけを、仕組みにしています。現場で不便が見つかれば、すぐに直します。</p></div>
-        <div class="reason rv"><div class="big n">1<small>本の線</small></div><h3>入口から口コミまで、つながる</h3><p>投稿や広告で知ってもらい、ページで伝え、公式LINEでつながり、予約・口コミへ。どこで止まっているかが数字で分かります。</p></div>
-        <div class="reason rv"><div class="big n">1<small>つから</small></div><h3>必要なものだけ、小さく始められる</h3><p>どのサービスも、ひとつだけでお使いいただけます。いまの困りごとに合うものから始めて、あとから組み合わせられます。</p></div>
       </div>
     </div>
   </section>
@@ -857,7 +1004,7 @@ jiko:'<div class="mk stk"><div class="pane"><div class="ttl">1件あたり（導
 };
 
 /* ===== サービスのデータ ===== */
-var SH={"threads":{"lead":"実際のアプリの画面です。お店の名前や投稿の文章は見本です。","g":[["ふだん使う画面",[["","assets/th-posts.jpg","投稿を確認して、承認する","できあがった投稿が一覧に並びます。「承認して投稿」を押すだけ。直したいときは編集、いらなければ削除できます。"],["","assets/th-richmenu.jpg","公式LINEのメニューから開ける","今日の投稿、コメント、投稿の成績まで、公式LINEの6つのボタンから開けます。"]]],["そのほかの画面",[["","assets/th-events.jpg","イベントの告知","開催日を入れると、当日までの告知投稿が日付つきで並びます。"],["ph","assets/th-home-sp.jpg","はじめの準備（スマホ）","やることが順番に出て、どこまで終わったかが％で分かります。"]]]]},"makaseru":{"lead":"実際のアプリの画面です（見本の整骨院で表示）。","g":[["お店が見る画面（パソコン・スマホ）",[["","assets/mk-dashboard.jpg","いまやることが1つ出る","画面のいちばん上に、次にやることが1つだけ出ます。できあがった広告案は、見て「承認」するだけです。"],["","assets/mk-omakase.jpg","お店の写真・動画からショート動画","撮る場面と秒数の指示が出ます。そのとおりにスマホで撮って選ぶと、テロップとナレーションつきの縦型動画になります。"],["","assets/mk-tools.jpg","便利ツール","コンセプト設計、キャッチコピー10案、規約チェック、広告費のシミュレーターをまとめています。"]]]]},"lp":{"lead":"業種ごとに作った見本のLPです（店名・料金・写真は見本）。スマホで開いたときの最初の画面です。","g":[["業種別の見本",[["ph","assets/lp-salon.jpg","ヘアサロン","落ち着いた色づかい。初回メニューと予約ボタンを最初の画面に。"],["ph","assets/lp-esthe.jpg","エステ","個室・女性専用の安心感を最初に伝える構成。"],["ph","assets/lp-pilates.jpg","ピラティス","体験レッスンの料金と特徴を、ひと目で。"],["ph","assets/lp-seitai.jpg","整体院","お悩みへの呼びかけから、初回体験のご案内へ。"]]]]},"keiro":{"lead":"実際の管理画面です（見本のお店のデータ）。","g":[["お店が見る画面",[["","assets/ke-dashboard.jpg","どこから友だちになったかが分かる","友だちの数、ブロック率、経路ごとの友だち追加数（Instagram広告・Google・チラシなど）が1画面に並びます。"],["","assets/ke-friends.jpg","友だち一人ひとりの流入経路","どの経路から登録した方かを、タグや反応の多さと一緒に一覧で見られます。"],["","assets/ke-steps.jpg","ステップ配信","友だち追加のあと、決めた順番でメッセージが自動で届きます。「チラシから来た方だけ」のように相手を分けられます。"]]]]},"kuchikomi":{"lead":"実際のアプリの画面です（見本の美容室で表示）。お客様がご自分のスマホで使います。","g":[["お客様が見る画面（スマホ・アプリ不要）",[["ph","assets/ku-top.jpg","はじめに確認","実際に来店した方だけが使えるよう、規約への同意と来店日の入力から始まります。"],["ph","assets/ku-steps.jpg","メニューと来店の目的を選ぶ","メニューや選択肢は、お店ごとに作ります。お客様は押して選ぶだけです。"],["ph","assets/ku-result.jpg","下書きが3案できる","選んだ内容から下書きが3案できます。自由に直してコピーし、Googleマップにはお客様ご本人が投稿します。"]]]]},"handsnote":{"lead":"実際の教材のページです。","g":[["教材の中身",[["","assets/hn-cover.jpg","毎号、1つのテーマを特集","vol.1は「腰痛の見立てと手技アプローチ実技」。"],["","assets/hn-check.jpg","鑑別チェック","「やり方 → 解釈 → 次の一手」の順でまとめています。"],["","assets/hn-gait.jpg","図解つき","歩行の見方など、動きは図で確かめられます。"]]]]},"jiko":{"lead":"ご導入いただいた院での、実際の取り組みの例です（院名は伏せています）。","g":[["自院アプリと院内の取り組み",[["ph","assets/jk-app-home.jpg","自院アプリのホーム画面","メニュー・予約・クーポン・スタンプ・協力企業のページをひとつに。"],["ph","assets/jk-app-coupon.jpg","アプリ限定クーポン","誕生月のクーポンなど、アプリの中でご案内します。"],["ph","assets/jk-app-stamp.jpg","スタンプカード","来院ごとにスタンプがたまります。"],["","assets/jk-machiai.jpg","待合スペースの協力企業コーナー","協力企業の広告やチラシを、この場所に無料で置かせていただいています。"]]]]},"salonos":{"lead":"サロンOSに含まれる仕組みの、実際の画面です（いずれも見本のデータ）。","g":[["含まれる仕組み",[["","assets/sk-board.jpg","予約・カルテ","ネット予約がそのまま予約表に入り、来店後はカルテを記録。"],["","assets/ke-dashboard.jpg","公式LINE・Keiro","どこから友だちになったかを計測し、配信まで。"],["","assets/th-posts.jpg","Threads投稿","できあがった投稿を確認して、承認するだけ。"],["","assets/mk-dashboard.jpg","マカセル（広告）","広告案の確認から成績の確認まで。"]]]]}};
+var SH={"threads":{"lead":"実際のアプリの画面です。お店の名前や投稿の文章は見本です。","g":[["ふだん使う画面",[["","assets/th-posts.jpg","投稿を確認して、承認する","できあがった投稿が一覧に並びます。「承認して投稿」を押すだけ。直したいときは編集、いらなければ削除できます。"],["","assets/th-richmenu.jpg","公式LINEのメニューから開ける","今日の投稿、コメント、投稿の成績まで、公式LINEの6つのボタンから開けます。"]]],["そのほかの画面",[["","assets/th-events.jpg","イベントの告知","開催日を入れると、当日までの告知投稿が日付つきで並びます。"],["ph","assets/th-home-sp.jpg","はじめの準備（スマホ）","やることが順番に出て、どこまで終わったかが％で分かります。"]]]]},"makaseru":{"lead":"実際のアプリの画面です（見本の整骨院で表示）。","g":[["お店が見る画面（パソコン・スマホ）",[["","assets/mk-dashboard.jpg","いまやることが1つ出る","画面のいちばん上に、次にやることが1つだけ出ます。できあがった広告案は、見て「承認」するだけです。"],["","assets/mk-omakase.jpg","お店の写真・動画からショート動画","撮る場面と秒数の指示が出ます。そのとおりにスマホで撮って選ぶと、テロップとナレーションつきの縦型動画になります。"],["","assets/mk-tools.jpg","便利ツール","コンセプト設計、キャッチコピー10案、規約チェック、広告費のシミュレーターをまとめています。"]]],["公式LINEで使う画面（アプリを開かなくても操作できます）",[["","assets/mk-line-make.jpg","メニュー「つくる」","動画をつくる、広告をつくる、できた案の確認・承認、撮り方、キャッチコピー、規約チェックなどを、公式LINEのボタンから始められます。"],["","assets/mk-line-manage.jpg","メニュー「見る・管理」","成果（今週・先週・今月）、準備と状況、残りの本数、店舗の設定、使い方、質問・連絡などを、公式LINEの中で確認できます。"]]]]},"lp":{"lead":"業種ごとに作った見本のLPです（店名・料金・写真は見本）。スマホで開いたときの最初の画面です。","g":[["業種別の見本",[["ph","assets/lp-salon.jpg","ヘアサロン","落ち着いた色づかい。初回メニューと予約ボタンを最初の画面に。"],["ph","assets/lp-esthe.jpg","エステ","個室・女性専用の安心感を最初に伝える構成。"],["ph","assets/lp-pilates.jpg","ピラティス","体験レッスンの料金と特徴を、ひと目で。"],["ph","assets/lp-seitai.jpg","整体院","お悩みへの呼びかけから、初回体験のご案内へ。"]]]]},"keiro":{"lead":"実際の管理画面です（見本のお店のデータ）。","g":[["お店が見る画面",[["","assets/ke-dashboard.jpg","どこから友だちになったかが分かる","友だちの数、ブロック率、経路ごとの友だち追加数（Instagram広告・Google・チラシなど）が1画面に並びます。"],["","assets/ke-friends.jpg","友だち一人ひとりの流入経路","どの経路から登録した方かを、タグや反応の多さと一緒に一覧で見られます。"],["","assets/ke-steps.jpg","ステップ配信","友だち追加のあと、決めた順番でメッセージが自動で届きます。「チラシから来た方だけ」のように相手を分けられます。"]]]]},"kuchikomi":{"lead":"実際のアプリの画面です（見本の美容室で表示）。お客様がご自分のスマホで使います。","g":[["お客様が見る画面（スマホ・アプリ不要）",[["ph","assets/ku-top.jpg","はじめに確認","実際に来店した方だけが使えるよう、規約への同意と来店日の入力から始まります。"],["ph","assets/ku-steps.jpg","メニューと来店の目的を選ぶ","メニューや選択肢は、お店ごとに作ります。お客様は押して選ぶだけです。"],["ph","assets/ku-result.jpg","下書きが3案できる","選んだ内容から下書きが3案できます。自由に直してコピーし、Googleマップにはお客様ご本人が投稿します。"]]]]},"handsnote":{"lead":"実際の教材のページです。","g":[["教材の中身",[["","assets/hn-cover.jpg","毎号、1つのテーマを特集","vol.1は「腰痛の見立てと手技アプローチ実技」。"],["","assets/hn-check.jpg","鑑別チェック","「やり方 → 解釈 → 次の一手」の順でまとめています。"],["","assets/hn-gait.jpg","図解つき","歩行の見方など、動きは図で確かめられます。"]]]]},"jiko":{"lead":"ご導入いただいた院での、実際の取り組みの例です（院名は伏せています）。","g":[["自院アプリと院内の取り組み",[["ph","assets/jk-app-home.jpg","自院アプリのホーム画面","メニュー・予約・クーポン・スタンプ・協力企業のページをひとつに。"],["ph","assets/jk-app-coupon.jpg","アプリ限定クーポン","誕生月のクーポンなど、アプリの中でご案内します。"],["ph","assets/jk-app-stamp.jpg","スタンプカード","来院ごとにスタンプがたまります。"],["","assets/jk-machiai.jpg","待合スペースの協力企業コーナー","協力企業の広告やチラシを、この場所に無料で置かせていただいています。"]]]]},"salonos":{"lead":"サロンOSに含まれる仕組みの、実際の画面です（いずれも見本のデータ）。","g":[["含まれる仕組み",[["","assets/sk-board.jpg","予約・カルテ","ネット予約がそのまま予約表に入り、来店後はカルテを記録。"],["","assets/ke-dashboard.jpg","公式LINE・Keiro","どこから友だちになったかを計測し、配信まで。"],["","assets/th-posts.jpg","Threads投稿","できあがった投稿を確認して、承認するだけ。"],["","assets/mk-dashboard.jpg","マカセル（広告）","広告案の確認から成績の確認まで。"]]]]}};
 var S=[
 {id:'threads',shots:SH.threads,stage:1,name:'Threads Studio',kana:'スレッズ スタジオ',status:'live',
  tl:'Threadsを触ったことがなくても、公式LINEの中だけで毎日の投稿が続きます。',
@@ -879,11 +1026,11 @@ var S=[
  target:'業種を問わず、広告を任せつつ、Instagramも育てたいお店・事業者',
  from:19800,fromLabel:'19,800',unit:'円/月〜',tags:['運用おまかせ','7日間無料','最低6か月'],
  pains:['広告を任せたいが、代行は高いうえに中身が見えない','Instagramのリールや投稿まで、手が回らない','広告の文章・画像・動画を、自分では用意できない'],
- flow:[['we','はじめの設定（Meta広告の準備・お店の登録）をZoomで一緒に行います'],['we','しっとるが広告とショート動画を作って出し、成績を見て入れ替えます'],['you','撮った写真・動画から、ショート動画を自分でも作れます。Instagramの投稿・リールにもそのまま使えます'],['you','慣れてきたら、自分で広告を出してみることもできます'],['we','毎週月曜の朝、成績と「次にどうするか」を公式LINEでお届けします']],
+ flow:[['we','はじめの設定（Meta広告の準備・お店の登録）をZoomで一緒に行います'],['we','しっとるが広告とショート動画を作って出し、成績を見て入れ替えます'],['you','撮った写真・動画から、ショート動画を自分でも作れます。Instagramの投稿・リールにもそのまま使えます'],['you','慣れてきたら、自分で広告を出してみることもできます'],['you','アプリを開かなくても、公式LINEのメニューから動画づくり・確認と承認・成果の確認ができます'],['we','毎週月曜の朝、成績と「次にどうするか」を公式LINEでお届けします']],
  outs:['しっとるが作って出す広告・ショート動画（毎月）と入れ替え','自分でも使える制作アプリ（広告文・画像・ショート動画）','Instagramの投稿・リールに使える素材','毎週月曜の朝、成績レポートを公式LINEでお届け','はじめの設定（Meta広告の準備から最初の広告まで・Zoom）'],
  plans:[{n:'ライト',p:'19,800',u:'円/月',rec:1,f:['作成 月60本','広告アカウント 1','しっとる制作 月1本']},{n:'プロ',p:'33,000',u:'円/月',f:['作成 月120本','広告アカウント 3','しっとる制作 月3本']},{n:'ビジネス',p:'49,500',u:'円/月',f:['作成 月200本','広告アカウント 6','しっとる制作 月5本']}],
  terms:[['無料お試し','7日間（期間中の解約は0円）'],['契約','最低6か月（7か月目から1か月ごと）'],['初期費用','0円'],['年払い','11か月分']],
- res:[['約1/3','広告のクリック単価（7月の手作業の広告 平均約57円 → マカセルで作った広告 平均約18円）'],['14円','いちばん良かった広告のクリック単価（整体・2026年10〜11月）'],['約29円','ご利用中の広告アカウント4件の平均クリック単価（直近7日間・すべてのクリック・2026年11月11日時点）'],['100店舗以上','広告運用の経験から作った、広告づくりの型を搭載']],  faq:[['広告は丸投げできますか？','できます。お店の登録とMetaとの接続はしっとるが行い、どのプランでも広告・ショート動画を作って出す・入れ替えるところまで、しっとるが担当します。'],['動画の素材は何を用意すれば？','お店で撮った動画がいちばんです（なければ写真）。撮り方の案内が画面と公式LINEに自動で届きます。'],['自分でも触れますか？','はい。アプリで広告文・画像・ショート動画を作れるので、Instagramの投稿・リールに使ったり、自分で広告を出してみたりできます。触る時間がない週は、おまかせのままで大丈夫です。']],
+ res:[['約1/3','広告のクリック単価（7月の手作業の広告 平均約57円 → マカセルで作った広告 平均約18円）'],['14円','いちばん良かった広告のクリック単価（整体・2026年10〜11月）'],['約29円','ご利用中の広告アカウント4件の平均クリック単価（直近7日間・すべてのクリック・2026年11月11日時点）'],['100店舗以上','広告運用の経験から作った、広告づくりの型を搭載']],  faq:[['広告は丸投げできますか？','できます。お店の登録とMetaとの接続はしっとるが行い、どのプランでも広告・ショート動画を作って出す・入れ替えるところまで、しっとるが担当します。'],['動画の素材は何を用意すれば？','お店で撮った動画がいちばんです（なければ写真）。撮り方の案内が画面と公式LINEに自動で届きます。'],['公式LINEだけで使えますか？','はい。公式LINEのメニュー（「つくる」「見る・管理」の2枚・18のボタン）から、動画づくり、広告づくり、できた案の確認と承認、成果の確認、店舗の設定、質問・連絡まで行えます。トップページで操作の体験ができます。'],['自分でも触れますか？','はい。アプリで広告文・画像・ショート動画を作れるので、Instagramの投稿・リールに使ったり、自分で広告を出してみたりできます。触る時間がない週は、おまかせのままで大丈夫です。']],
  cta:['7日間無料で始める','https://app.s-toru.com'],lp:'https://shittoruad-gif.github.io/makaseru-lp/',video:'https://www.youtube.com/watch?v=1Xa0zc1LI8g',doc:'makaseru',pair:['lp','keiro']},
 
 {id:'lp',shots:SH.lp,stage:3,name:'LP制作サービス',status:'ready',
@@ -1080,6 +1227,95 @@ function route(){
   else if(wasDetail){window.scrollTo({top:0,behavior:'instant'})}
  }
 }
+/* ===== サービス早見表 ===== */
+(function(){
+ var t=document.getElementById('hayamiTable');if(!t)return;
+ var STG=['','知ってもらう','呼び込む','中身を伝える','つながる','予約・来店','口コミ'];
+ var rows=S.filter(function(x){return x.stage>=1&&x.stage<=6}).sort(function(a,b){return a.stage-b.stage});
+ t.innerHTML='<thead><tr><th scope="col">場面</th><th scope="col">サービス</th><th scope="col">ひとことで</th><th scope="col">料金（税込）</th><th scope="col">お試し・ご契約</th></tr></thead><tbody>'+
+  rows.map(function(x){
+   var tm=(x.terms||[]).filter(function(r){return /お試し|契約|初期/.test(r[0])}).map(function(r){return esc(r[0])+'：'+esc(r[1])}).join('<br>');
+   return '<tr><td><span class="st">'+x.stage+'</span>'+esc(STG[x.stage])+'</td><th scope="row"><a href="#'+x.id+'">'+esc(x.name)+'</a></th><td>'+esc(x.tl)+'</td><td><span class="yen">'+esc(x.fromLabel||'')+'</span> '+esc(x.unit||'')+'</td><td>'+tm+'</td></tr>'}).join('')+'</tbody>';
+})();
+
+/* ===== 公式LINEの体験（見本。どこにも送らない） ===== */
+(function(){
+ var log=document.getElementById('tkLog'),q=document.getElementById('tkQ'),menu=document.getElementById('tkMenu'),img=document.getElementById('tkImg');
+ if(!log||!menu)return;
+ var STORE='見本の整体院';
+ var MAKE=[['vmake','動画をつくる','素材を送るだけ'],['make','広告をつくる','画像と文章'],['drafts','確認・承認','できた案を見る'],['shoot','撮り方','何を撮ればいいか'],['tcopy','キャッチコピー','テーマから10案'],['tcheck','規約チェック','使えない言葉を確認'],['tmeeting','打ち合わせメモ','メモから広告案'],['media','素材','送った動画・写真'],['iglist','投稿の予約','予定と取り消し']];
+ var MANAGE=[['rp','成果','今週・先週・今月'],['me','準備と状況','次にやること'],['usage','残りの本数','内訳と次に戻る日'],['st','店舗の設定','予算・地域・相手'],['guide','使い方','毎月の流れ・コツ'],['contact','質問・連絡','このトークに送るだけ'],['plan','料金プラン','今のプラン・変更'],['mylink','連携の点検','Metaとのつながり'],['track','予約の計測','状態とテスト']];
+ var SAY={vmake:'動画をつくる',make:'広告をつくる',drafts:'確認する案',shoot:'撮り方',tcopy:'キャッチコピー',tcheck:'規約チェック',tmeeting:'打ち合わせメモ',media:'素材を見る',iglist:'投稿の予約を見る',rp:'成果を見る',me:'準備と状況',usage:'残りの本数',st:'店舗の設定',guide:'使い方',contact:'質問・連絡したい',plan:'料金プラン',mylink:'連携の点検',track:'予約の計測'};
+ var tab=0,timer=null;
+ function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+ function add(e){log.appendChild(e);log.scrollTop=log.scrollHeight;return e}
+ function bot(t){return add(el('div','tk-b',t))}
+ function me(t){return add(el('div','tk-b me',t))}
+ function sys(t){return add(el('div','tk-b sys',t))}
+ function quick(items){q.textContent='';items.forEach(function(it){var b=el('button',null,it[0]);b.type='button';b.addEventListener('click',function(){q.textContent='';it[1]()});q.appendChild(b)})}
+ function later(fn,ms){clearTimeout(timer);timer=setTimeout(fn,ms||500)}
+ function btn(card,label,primary,fn){var b=el('button',primary?'p':null,label);b.type='button';b.addEventListener('click',function(){fn(b)});card.appendChild(b);return b}
+ function buildMenu(){
+  Array.prototype.slice.call(menu.querySelectorAll('button')).forEach(function(b){b.remove()});
+  img.src=tab?'assets/mk-line-manage.jpg':'assets/mk-line-make.jpg';
+  [['つくる',0],['見る・管理',1]].forEach(function(t){var b=el('button');b.type='button';b.setAttribute('aria-label','メニュー「'+t[0]+'」に切り替える');b.style.cssText='left:'+(t[1]*50)+'%;top:0;width:50%;height:12.4%';b.addEventListener('click',function(){tab=t[1];buildMenu()});menu.appendChild(b)});
+  (tab?MANAGE:MAKE).forEach(function(m,i){var b=el('button');b.type='button';b.setAttribute('aria-label',m[1]+'（'+m[2]+'）');b.style.cssText='left:'+((i%3)*33.333)+'%;top:'+(12.4+Math.floor(i/3)*29.2)+'%;width:33.333%;height:29.2%';b.addEventListener('click',function(){run(m[0])});menu.appendChild(b)});
+ }
+ function find(a){var all=MAKE.concat(MANAGE);for(var i=0;i<all.length;i++)if(all[i][0]===a)return all[i];return null}
+ var FLOW={
+  vmake:function(){
+   bot(STORE+'の動画を作ります。\nお店の動画か写真を、2〜6本このトークに送ってください（動画は1本3秒以上。写真と動画はどちらか一方）。\n送り終わったら「作る」を押してください。');
+   quick([['写真を3枚送る（体験）',function(){
+    var th=el('div','tk-th');['施術','店内','外観'].forEach(function(t){th.appendChild(el('i',null,t))});add(th);
+    later(function(){bot('3本受け取りました。続けて送るか、「作る」を押してください。');
+     quick([['作る',function(){me('作る');later(function(){
+      bot(STORE+'のテロップ案が3つできました。横に動かして見比べ、作りたい案のボタンを押してください。');
+      var row=el('div','tk-row');
+      [['朝起きると首が重い方へ','首・肩・背中をまとめてほぐす60分'],['デスクワークの肩こりに','国家資格者が、原因から説明します'],['はじめての方へ','初回は、お話を聞く時間を長めに']].forEach(function(c){
+       var card=el('div','tk-card');card.appendChild(el('b',null,c[0]));card.appendChild(el('small',null,c[1]));
+       btn(card,'この案で作る',true,function(){Array.prototype.slice.call(row.querySelectorAll('button')).forEach(function(x){x.disabled=true});me('この案で作る');
+        later(function(){bot('いま作っています。できあがるまで少しお待ちください。');later(function(){
+         add(el('div','tk-vid','縦型のショート動画\n（見本）'));
+         var r=el('div','tk-card');r.appendChild(el('b',null,STORE+'の動画ができました'));r.appendChild(el('small',null,'見出し：'+c[0]));r.appendChild(el('small',null,'音楽：明るめ'));
+         function end(label,say,res){btn(r,label,label==='承認して素材を受け取る',function(){Array.prototype.slice.call(r.querySelectorAll('button')).forEach(function(x){x.disabled=true});me(say);later(function(){sys(res);sys('体験はここまでです。ほかのボタンも押してみてください')})})}
+         end('承認して素材を受け取る','承認します','実際は、ここで動画の素材が届きます');
+         end('Instagramに投稿する','Instagramに投稿する','実際は、日時を選んでInstagramへ投稿できます');
+         end('音楽を変える','音楽を変えたいです','実際は、音楽を選び直して作り直せます');
+         end('別の案で作る','別の案で作る','実際は、ほかのテロップ案で作り直せます');
+         add(r);
+        },1400)},500)});
+       row.appendChild(card)});
+      add(row)},700)}]])},700)}]]);
+  },
+  rp:function(){
+   bot('どの期間の成果を見ますか？');
+   var P=[['今週',['3,480','96','2.76','22','2,112','2']],['先週',['8,920','231','2.59','19','4,389','5']],['今月',['31,400','802','2.55','20','16,040','17']],['先月',['28,150','655','2.33','24','15,720','13']]];
+   function show(p){me(p[0]+'の成果');later(function(){var v=p[1];
+    bot(p[0]+'の成果\n\n表示回数：'+v[0]+'回\nクリック：'+v[1]+'回（クリック率 '+v[2]+'%）\nクリック単価：'+v[3]+'円\n広告費：'+v[4]+'円\n予約・問い合わせ：'+v[5]+'件\n\n良かった広告：「朝起きると首が重い方へ」\n見直したい広告：「はじめての方へ」\n\n改善の提案\n・反応の良い「首」の広告を続け、動画をもう1本足しましょう');
+    sys('数字は見本です');quick(P.map(function(x){return [x[0]+'の成果',function(){show(x)}]}))},600)}
+   quick(P.map(function(x){return [x[0]+'の成果',function(){show(x)}]}));
+  },
+  shoot:function(){
+   bot('【動画の素材の撮り方】\n\n撮り方の基本\n1. 縦向き（9:16）で撮る。見せたい所を、スマホのグリッドの真ん中に置く\n2. 1つの施術を、角度を変えて4カット：引き・寄り・横・真上。1カット10秒ほど\n3. 三脚で、カメラを1m以上の高さに\n4. 撮る前に、タオル・コード・私物を片付ける。明るい時間に撮る\n5. 受けている人の表情が入るカットを、必ず1つ入れる');
+   sys('実際は、準備・場面・角度の撮り分けまで届きます');
+   quick([['動画をつくる',function(){run('vmake')}]]);
+  }
+ };
+ function run(a){
+  clearTimeout(timer);q.textContent='';
+  var m=find(a);me(SAY[a]||(m?m[1]:a));
+  later(function(){
+   if(FLOW[a]){FLOW[a]();return}
+   bot('「'+m[1]+'」（'+m[2]+'）の画面が、実際はここに届きます。');
+   sys('体験できるのは「動画をつくる」「成果」「撮り方」の3つです');
+   quick([['動画をつくる',function(){run('vmake')}],['成果を見る',function(){tab=1;buildMenu();run('rp')}],['撮り方',function(){run('shoot')}]]);
+  },450);
+ }
+ buildMenu();
+ bot('マカセルの公式LINEです。下のメニューから、やりたいことを選んでください。');
+ sys('体験用の見本です。まずは「動画をつくる」を押してみてください');
+ Array.prototype.slice.call(document.querySelectorAll('[data-tk]')).forEach(function(b){b.addEventListener('click',function(){var a=b.getAttribute('data-tk');tab=a==='rp'?1:0;buildMenu();document.getElementById('tkPhone').scrollIntoView({behavior:'smooth',block:'center'});run(a)})});
+})();
 window.addEventListener('hashchange',route);route();
 
 /* ===== 1分診断 ===== */
