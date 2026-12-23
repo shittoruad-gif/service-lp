@@ -627,6 +627,66 @@ table.sttbl .st{display:inline-block;font-family:var(--f-num);font-weight:800;fo
 .tk-switch button{font:inherit;font-family:var(--f-display);font-weight:700;font-size:15px;cursor:pointer;min-height:46px;padding:8px 22px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--sub)}
 .tk-switch button[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:var(--on-blue)}
 .d-sec .tk-grid{margin-top:14px}
+.tk-log>*{flex-shrink:0}
+.tk-phone.app{background:#F3F7F8}
+.tk-phone.app .tk-log{height:470px}
+.tk-phone:not(.app) .tk-log{height:430px;position:relative}
+.tk-phone.app .tk-log{position:relative}
+.tk-h{display:grid;gap:2px;align-self:stretch;padding:2px 2px 4px}
+.tk-h span{font-family:var(--f-num);font-weight:800;font-size:11.5px;color:#9A4D0C;letter-spacing:.08em}
+.tk-h b{font-family:var(--f-display);font-size:16px;color:#0F2636}
+.tk-h small{font-size:12px;color:#53706F}
+.tk-lab{align-self:stretch;font-size:12px;font-weight:700;color:#53706F;margin-top:2px}
+.tk-chips{display:flex;flex-wrap:wrap;gap:6px;align-self:stretch}
+.tk-chips button{font:inherit;font-size:13px;font-weight:700;cursor:pointer;min-height:40px;padding:6px 13px;border-radius:999px;border:1.5px solid #B9CCD3;background:#fff;color:#0F2636}
+.tk-chips button[aria-pressed="true"]{background:#12858A;border-color:#12858A;color:#fff}
+.tk-big{font:inherit;font-size:14px;font-weight:700;cursor:pointer;min-height:46px;border:0;border-radius:11px;background:#EF8A2F;color:#0F2636;align-self:stretch;padding:8px 12px}
+.tk-card.tk-wide{max-width:none;align-self:stretch;border:1px solid #D6E4E5}
+.tk-card small{white-space:pre-line}
+.tk-shot{align-self:stretch;display:grid;gap:6px}
+.tk-shot img{width:100%;height:auto;border-radius:12px;border:1px solid #D6E4E5;display:block}
+.tk-shot small{font-size:12px;color:#53706F}
+.tk-cal{align-self:stretch;display:grid;grid-template-columns:52px repeat(3,minmax(0,1fr));gap:6px;align-items:center;font-size:11.5px;color:#53706F;text-align:center}
+.tk-cal button{font:inherit;font-size:17px;font-weight:800;min-height:44px;border-radius:10px;border:1.5px solid #12858A;background:#fff;color:#12858A;cursor:pointer}
+.tk-cal button:disabled{border-color:#D6E4E5;background:#EDF2F3;color:#9DB4BA;cursor:default}
+.tk-bar2{display:grid;grid-template-columns:92px 1fr 64px;gap:8px;align-items:center;font-size:12px;color:#0F2636}
+.tk-bar2 div{background:#E4EDEE;border-radius:999px;height:9px;overflow:hidden}
+.tk-bar2 i{display:block;height:100%;background:#4EA3A7;border-radius:999px}
+.tk-bar2 b{font-family:var(--f-num);font-size:13px;text-align:right}
+.tk-bar2.hit i{background:#EF8A2F}
+.tk-bar2.hit b{color:#9A4D0C}
+.tk-bar em{font-style:normal;font-size:24px;line-height:1;margin-right:2px;opacity:.8}
+.tk-r{display:flex;gap:6px;align-items:flex-end;align-self:stretch}
+.tk-r.me{justify-content:flex-end}
+.tk-r .tk-av{flex:0 0 30px;width:30px;height:30px;border-radius:50%;background:#1D6B57;color:#fff;display:grid;place-items:center;font-style:normal;font-size:12px;font-weight:700;align-self:flex-start;margin-top:14px}
+.tk-rc{display:grid;gap:2px;min-width:0;max-width:74%}
+.tk-rc small{font-size:10.5px;color:#0F2636;opacity:.75}
+.tk-r .tk-b{max-width:100%}
+.tk-r.me .tk-b{max-width:74%}
+.tk-r time{font-size:9.5px;color:#0F2636;opacity:.7;white-space:pre;line-height:1.3;text-align:right}
+.tk-mbar{background:#fff;border-top:1px solid #D6E4E5;font-size:12px;font-weight:700;color:#0F2636;text-align:center;padding:7px}
+.tk-card{box-shadow:0 1px 2px rgba(14,34,54,.12)}
+.tk-card b:first-child{color:#0E8388}
+.tk-vid2{align-self:flex-start;margin-left:36px;width:158px;aspect-ratio:9/16;border-radius:14px;background:linear-gradient(175deg,#2B4B55 0%,#12858A 55%,#0F2636 100%);position:relative;overflow:hidden;color:#fff}
+.tk-vid2 .tp{position:absolute;left:8px;right:8px;top:18%;font-family:var(--f-display);font-weight:900;font-size:15px;line-height:1.35;text-align:center;text-shadow:0 2px 6px rgba(0,0,0,.5)}
+.tk-vid2 .sb{position:absolute;left:8px;right:8px;bottom:14%;font-size:10.5px;text-align:center;background:rgba(0,0,0,.45);border-radius:6px;padding:3px 5px}
+.tk-vid2 .pl,.tk-igad .pl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.9);color:#0F2636;display:grid;place-items:center;font-size:16px;padding-left:3px}
+.tk-vid2 .du{position:absolute;right:7px;bottom:6px;font-size:10px;background:rgba(0,0,0,.55);border-radius:5px;padding:1px 5px}
+.tk-thp{margin-left:36px}
+.tk-thp,.tk-igad{align-self:stretch;background:#fff;border-radius:14px;padding:11px;display:grid;gap:8px;color:#0F2636;box-shadow:0 1px 2px rgba(14,34,54,.12)}
+.tk-thp .h,.tk-igad .h{display:flex;gap:8px;align-items:center}
+.tk-thp .h i,.tk-igad .h i{width:32px;height:32px;border-radius:50%;background:#12858A;color:#fff;display:grid;place-items:center;font-style:normal;font-size:12px;font-weight:700}
+.tk-thp .h div,.tk-igad .h div{display:grid;line-height:1.3}
+.tk-thp .h b,.tk-igad .h b{font-size:13px}
+.tk-thp .h small,.tk-igad .h small{font-size:11px;color:#53706F}
+.tk-thp p,.tk-igad p{margin:0;font-size:13px;line-height:1.7;white-space:pre-line}
+.tk-thp .ic{font-size:12px;color:#53706F;letter-spacing:.02em}
+.tk-igad{padding:0;overflow:hidden;align-self:flex-start;width:236px;margin-left:36px}
+.tk-igad .h{padding:9px 11px 0}
+.tk-igad .im{position:relative;aspect-ratio:1/1;background:linear-gradient(175deg,#2B4B55 0%,#12858A 55%,#0F2636 100%)}
+.tk-igad .im .tp{position:absolute;left:12px;right:12px;top:16%;color:#fff;font-family:var(--f-display);font-weight:900;font-size:19px;line-height:1.35;text-align:center;text-shadow:0 2px 6px rgba(0,0,0,.5)}
+.tk-igad .cta{background:#E4F2F2;color:#0F2636;font-size:12.5px;font-weight:700;padding:8px 11px}
+.tk-igad p{padding:0 11px 11px}
 </style>
 
 <header class="top">
@@ -785,8 +845,8 @@ table.sttbl .st{display:inline-block;font-family:var(--f-num);font-weight:800;fo
     <div class="wrap">
       <div class="sec-head rv">
         <p class="eyebrow">さわって分かる</p>
-        <h2>公式LINEだけで操作できます。押して試せます</h2>
-        <p>下の画面は、実際の公式LINEと同じメニューです。ボタンを押すと、実際と同じ流れで返事が返ってきます。サービスを選んでお試しください。</p>
+        <h2>6つのサービスを、この場で試せます</h2>
+        <p>サービスを選ぶと、右に体験用の画面が出ます。ボタンを押すと、実際と同じ流れで進みます。Threads Studio とマカセルは、実際の公式LINEと同じメニューです。</p>
       </div>
       <div class="tk-switch rv" id="tkSwitch" role="group" aria-label="体験するサービス"></div>
       <div class="rv" id="tkTop"></div>
@@ -1262,7 +1322,7 @@ function renderDetail(s){
  '<div class="ctas">'+ext(ctaHref(s),s.cta[0])+(s.cta[1]!==FORM?ext(formUrl([s.id],s.name+'について相談したい'),'まず相談する','btn ghost'):'')+'</div></div>'+
  '<div class="detail-vis">'+MOCK[s.id]+'</div></div>'+
  '<section class="d-sec"><h2>こんなお悩みに</h2><ul class="d-pains">'+s.pains.map(function(p){return '<li>'+esc(p)+'</li>'}).join('')+'</ul></section>'+
- (DEMO[s.id]?'<section class="d-sec" id="d-taiken"><h2>さわって試す（公式LINEの体験）</h2><p class="muted">実際の公式LINEと同じメニューです。ボタンを押すと、実際と同じ流れで返事が返ってきます。</p><div class="tk-mount" data-demo="'+s.id+'"></div></section>':'')+
+ (DEMO[s.id]?'<section class="d-sec" id="d-taiken"><h2>さわって試す（体験）</h2><p class="muted">ボタンを押すと、実際と同じ流れで進みます。</p><div class="tk-mount" data-demo="'+s.id+'"></div></section>':'')+
  (s.shots?(function(){var n=0;return '<section class="d-sec"><h2>実際の画面</h2><p class="muted">'+esc(s.shots.lead)+'</p>'+s.shots.g.map(function(g){var ph=g[1].filter(function(f){return f[0]==='ph'}).length;return '<h3 class="shots-h">'+esc(g[0])+'</h3><div class="shots'+(ph===g[1].length&&ph>2?' allph':'')+'">'+g[1].map(function(f){n++;return '<figure class="'+f[0]+'"><img loading="lazy" src="'+f[1]+'" alt="'+esc(f[2])+'の画面"><figcaption><b><span class="no">'+n+'</span>'+esc(f[2])+'</b>'+esc(f[3])+'</figcaption></figure>'}).join('')+'</div>'}).join('')+'</section>'})():'')+
  '<section class="d-sec"><h2>使い方の流れ</h2><ol class="flow">'+s.flow.map(function(f){return '<li><p><span class="who'+(f[0]==='you'?' you':'')+'">'+(f[0]==='you'?'お店':'しっとる・仕組み')+'</span>'+esc(f[1])+'</p></li>'}).join('')+'</ol></section>'+
  '<section class="d-sec"><h2>お届けするもの</h2><ul class="outs">'+s.outs.map(function(o){return '<li><span>'+esc(o)+'</span></li>'}).join('')+'</ul></section>';
@@ -1318,40 +1378,46 @@ function mountDemo(box,id){
  box.setAttribute('data-on',id);box.textContent='';
  function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
  var grid=el('div','tk-grid'),txt=el('div','tk-txt'),right=el('div');
- txt.appendChild(el('h3',null,'まずは、このボタンを押してみてください'));
+ txt.appendChild(el('h3',null,cfg.start?'右の画面を、そのまま押して進めてください':'まずは、このボタンを押してみてください'));
  var tryBox=el('div','tk-try');txt.appendChild(tryBox);
  var ol=el('ol');cfg.points.forEach(function(pt){var li=el('li');li.appendChild(el('b',null,pt[0]));li.appendChild(document.createTextNode('：'+pt[1]));ol.appendChild(li)});txt.appendChild(ol);
  txt.appendChild(el('p',null,cfg.about));
- var phone=el('div','tk-phone'),bar=el('div','tk-bar'),log=el('div','tk-log'),q=el('div','tk-q'),menu=el('div','tk-menu'),img=el('img');
- bar.appendChild(el('i',null,cfg.avatar));bar.appendChild(document.createTextNode(cfg.title));bar.appendChild(el('span',null,'体験用の見本'));
+ var phone=el('div','tk-phone'+(cfg.skin==='app'?' app':'')),bar=el('div','tk-bar'),log=el('div','tk-log'),q=el('div','tk-q'),menu=el('div','tk-menu'),img=el('img');
+ bar.appendChild(el('em',null,'‹'));bar.appendChild(document.createTextNode(cfg.title));bar.appendChild(el('span',null,'体験用の見本'));
  log.setAttribute('role','log');log.setAttribute('aria-live','polite');log.setAttribute('aria-label',cfg.title+'の公式LINEの体験の画面');
  img.alt=cfg.title+'の公式LINEのメニュー';img.width=1100;img.height=742;menu.appendChild(img);
- phone.appendChild(bar);phone.appendChild(log);phone.appendChild(q);phone.appendChild(menu);
- right.appendChild(phone);right.appendChild(el('p','tk-note','体験用の見本です。メニューは実際の画像、店名・数字・投稿や動画は見本で、文面は一部を短くしています。ここで押した内容は、どこにも送られません。'));
+ phone.appendChild(bar);phone.appendChild(log);phone.appendChild(q);if(cfg.menus){var mb=el('div','tk-mbar','メニューを開く ▾');phone.appendChild(mb);phone.appendChild(menu)}
+ right.appendChild(phone);right.appendChild(el('p','tk-note',cfg.note||'体験用の見本です。メニューは実際の画像、店名・数字・投稿や動画は見本で、文面は一部を短くしています。ここで押した内容は、どこにも送られません。'));
  grid.appendChild(txt);grid.appendChild(right);box.appendChild(grid);
  var tab=0,timer=null;
  var ui={
   el:el,
-  add:function(e){log.appendChild(e);log.scrollTop=log.scrollHeight;return e},
-  bot:function(t){return ui.add(el('div','tk-b',t))},
-  me:function(t){return ui.add(el('div','tk-b me',t))},
+  add:function(e){log.appendChild(e);log.scrollTop=e.offsetHeight>log.clientHeight*0.6?Math.max(0,e.offsetTop-8):log.scrollHeight;return e},
+  now:function(){var d=new Date();return d.getHours()+':'+('0'+d.getMinutes()).slice(-2)},
+  bot:function(t){if(cfg.skin==='app')return ui.add(el('div','tk-b',t));var r=el('div','tk-r'),c=el('div','tk-rc');r.appendChild(el('i','tk-av',cfg.avatar));c.appendChild(el('small',null,cfg.title));c.appendChild(el('div','tk-b',t));r.appendChild(c);r.appendChild(el('time',null,ui.now()));return ui.add(r)},
+  me:function(t){var r=el('div','tk-r me');r.appendChild(el('time',null,'既読\n'+ui.now()));r.appendChild(el('div','tk-b me',t));return ui.add(r)},
   sys:function(t){return ui.add(el('div','tk-b sys',t))},
   quick:function(items){q.textContent='';items.forEach(function(it){var b=el('button',null,it[0]);b.type='button';b.addEventListener('click',function(){q.textContent='';it[1]()});q.appendChild(b)})},
   later:function(fn,ms){clearTimeout(timer);timer=setTimeout(fn,ms||500)},
   btn:function(card,label,primary,fn){var b=el('button',primary?'p':null,label);b.type='button';b.addEventListener('click',function(){fn(b)});card.appendChild(b);return b},
+  clear:function(){clearTimeout(timer);log.textContent='';q.textContent=''},
+  head:function(step,title,sub){var h=el('div','tk-h');if(step)h.appendChild(el('span',null,step));h.appendChild(el('b',null,title));if(sub)h.appendChild(el('small',null,sub));return ui.add(h)},
+  chips:function(items,multi,onChange){var w=el('div','tk-chips'),sel=[];items.forEach(function(t){var b=el('button',null,t);b.type='button';b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){if(multi){var i=sel.indexOf(t);if(i<0)sel.push(t);else sel.splice(i,1)}else{sel=[t]}Array.prototype.slice.call(w.children).forEach(function(c){c.setAttribute('aria-pressed',sel.indexOf(c.textContent)>=0?'true':'false')});if(onChange)onChange(sel.slice())});w.appendChild(b)});ui.add(w);return {get:function(){return sel.slice()}}},
+  big:function(label,fn){var b=el('button','tk-big',label);b.type='button';b.addEventListener('click',function(){fn(b)});return ui.add(b)},
   lock:function(card){Array.prototype.slice.call(card.querySelectorAll('button')).forEach(function(x){x.disabled=true})},
   run:run,
   setTab:function(t){tab=t;buildMenu()}
  };
  function buildMenu(){
+  if(!cfg.menus)return;
   Array.prototype.slice.call(menu.querySelectorAll('button')).forEach(function(b){b.remove()});
   var m=cfg.menus[tab],top=cfg.tabH||0,rows=Math.ceil(m.btns.length/cfg.cols),h=(100-top)/rows,w=100/cfg.cols;
   img.src=m.img;
   if(cfg.menus.length>1)cfg.menus.forEach(function(mm,i){var b=el('button');b.type='button';b.setAttribute('aria-label','メニュー「'+mm.name+'」に切り替える');b.style.cssText='left:'+(i*100/cfg.menus.length)+'%;top:0;width:'+(100/cfg.menus.length)+'%;height:'+top+'%';b.addEventListener('click',function(){tab=i;buildMenu()});menu.appendChild(b)});
   m.btns.forEach(function(x,i){var b=el('button');b.type='button';b.setAttribute('aria-label',x[1]+'（'+x[2]+'）');b.style.cssText='left:'+((i%cfg.cols)*w)+'%;top:'+(top+Math.floor(i/cfg.cols)*h)+'%;width:'+w+'%;height:'+h+'%';b.addEventListener('click',function(){run(x[0])});menu.appendChild(b)});
  }
- function find(a){for(var t=0;t<cfg.menus.length;t++){var bs=cfg.menus[t].btns;for(var i=0;i<bs.length;i++)if(bs[i][0]===a)return {b:bs[i],tab:t}}return null}
- function tryQuick(){return cfg.tries.map(function(a){var f=find(a);return [f.b[1],function(){run(a)}]})}
+ function find(a){if(!cfg.menus)return null;for(var t=0;t<cfg.menus.length;t++){var bs=cfg.menus[t].btns;for(var i=0;i<bs.length;i++)if(bs[i][0]===a)return {b:bs[i],tab:t}}return null}
+ function tryQuick(){return (cfg.tries||[]).map(function(a){var f=find(a);return [f.b[1],function(){run(a)}]})}
  function run(a){
   clearTimeout(timer);q.textContent='';
   var f=find(a);if(!f)return;if(f.tab!==tab){tab=f.tab;buildMenu()}
@@ -1363,10 +1429,10 @@ function mountDemo(box,id){
    ui.quick(tryQuick());
   },450);
  }
- cfg.tries.forEach(function(a){var f=find(a),b=el('button',null,f.b[1]);b.type='button';b.addEventListener('click',function(){phone.scrollIntoView({behavior:'smooth',block:'center'});run(a)});tryBox.appendChild(b)});
+ (cfg.tries||[]).forEach(function(a){var f=find(a),b=el('button',null,f.b[1]);b.type='button';b.addEventListener('click',function(){phone.scrollIntoView({behavior:'smooth',block:'center'});run(a)});tryBox.appendChild(b)});
  buildMenu();
- ui.bot(cfg.hello);
- ui.sys('体験用の見本です。まずは「'+find(cfg.tries[0]).b[1]+'」を押してみてください');
+ if(cfg.start){var rb=el('button',null,'最初からやり直す');rb.type='button';rb.addEventListener('click',function(){ui.clear();cfg.start(ui)});tryBox.appendChild(rb);cfg.start(ui)}
+ else{ui.bot(cfg.hello);ui.sys('体験用の見本です。まずは「'+find(cfg.tries[0]).b[1]+'」を押してみてください')}
 }
 function mountDemos(root){Array.prototype.slice.call(root.querySelectorAll('.tk-mount')).forEach(function(b){mountDemo(b,b.getAttribute('data-demo'))})}
 
@@ -1393,10 +1459,10 @@ DEMO.makaseru=(function(){
         var card=u.el('div','tk-card');card.appendChild(u.el('b',null,c[0]));card.appendChild(u.el('small',null,c[1]));
         u.btn(card,'この案で作る',true,function(){u.lock(row);u.me('この案で作る');
          u.later(function(){u.bot('いま作っています。できあがるまで少しお待ちください。');u.later(function(){
-          u.add(u.el('div','tk-vid','縦型のショート動画\n（見本）'));
+          var vd=u.el('div','tk-vid2');vd.appendChild(u.el('span','tp',c[0]));vd.appendChild(u.el('span','pl','▶'));vd.appendChild(u.el('span','sb',c[1]));vd.appendChild(u.el('span','du','0:15'));u.add(vd);
           var r=u.el('div','tk-card');r.appendChild(u.el('b',null,STORE+'の動画ができました'));r.appendChild(u.el('small',null,'見出し：'+c[0]));r.appendChild(u.el('small',null,'音楽：明るめ'));
           function end(label,say,res,pr){u.btn(r,label,pr,function(){u.lock(r);u.me(say);u.later(function(){u.sys(res);u.sys('体験はここまでです。ほかのボタンも押してみてください')})})}
-          end('承認して素材を受け取る','承認します','実際は、ここで動画の素材が届きます',true);
+          u.btn(r,'承認して素材を受け取る',true,function(){u.lock(r);u.me('承認します');u.later(function(){u.sys('広告として出ると、Instagramではこう見えます');var ad=u.el('div','tk-igad'),hd=u.el('div','h');hd.appendChild(u.el('i',null,'見'));var nm=u.el('div');nm.appendChild(u.el('b',null,'mihon_seitai'));nm.appendChild(u.el('small',null,'広告'));hd.appendChild(nm);ad.appendChild(hd);var im=u.el('div','im');im.appendChild(u.el('span','tp',c[0]));im.appendChild(u.el('span','pl','▶'));ad.appendChild(im);ad.appendChild(u.el('div','cta','詳しくはこちら　›'));ad.appendChild(u.el('p',null,c[1]+'。まずは公式LINEでご相談ください。'));u.add(ad);u.sys('体験はここまでです。ほかのボタンも押してみてください')},600)});
           end('Instagramに投稿する','Instagramに投稿する','実際は、日時を選んでInstagramへ投稿できます');
           end('音楽を変える','音楽を変えたいです','実際は、音楽を選び直して作り直せます');
           end('別の案で作る','別の案で作る','実際は、ほかのテロップ案で作り直せます');
@@ -1430,7 +1496,7 @@ DEMO.threads=(function(){
  function card(u,text,when){
   var c=u.el('div','tk-card');c.appendChild(u.el('b',null,ACC));c.appendChild(u.el('small',null,when||'本日 19:00 に公開予定'));
   var body=u.el('div',null,text);body.style.cssText='white-space:pre-line;font-size:13px;line-height:1.65';c.appendChild(body);
-  u.btn(c,'これで投稿する',true,function(){u.lock(c);u.me('これで投稿する');u.later(function(){u.bot('承認しました。19:00に公開します。');u.sys('文面は見本です。実際も、この1回で確認は終わりです');u.quick([['投稿の成績',function(){u.run('stats')}]])})});
+  u.btn(c,'これで投稿する',true,function(){u.lock(c);u.me('これで投稿する');u.later(function(){u.bot('承認しました。19:00に公開します。');u.sys('公開されると、Threadsではこう見えます');var pv=u.el('div','tk-thp'),hd=u.el('div','h');hd.appendChild(u.el('i',null,'見'));var nm=u.el('div');nm.appendChild(u.el('b',null,ACC.slice(1)));nm.appendChild(u.el('small',null,'19:00'));hd.appendChild(nm);pv.appendChild(hd);var tx=u.el('p',null,text);pv.appendChild(tx);pv.appendChild(u.el('div','ic','♡ 18　　◯ 2　　⟲ 1　　➤'));u.add(pv);u.quick([['投稿の成績',function(){u.run('stats')}]])})});
   u.btn(c,'直す',false,function(){u.lock(c);u.me('直す');u.later(function(){u.bot('どのように直しますか？このトークに、文で送ってください。');u.quick([['もっと短く（体験）',function(){u.me('もっと短く');u.later(function(){u.bot('書き直しました。こちらでよろしければ「これで投稿する」を押してください。');card(u,POSTS[1])},900)}]])})});
   u.btn(c,'見送る',false,function(){u.lock(c);u.me('見送る');u.later(function(){u.bot('見送りました。この投稿は公開されません。');u.quick([['代わりを作る',function(){u.me('代わりを作る');u.later(function(){u.bot('代わりの案ができました。');card(u,POSTS[2])},900)}]])})});
   u.add(c);
@@ -1449,11 +1515,112 @@ DEMO.threads=(function(){
   }};
 })();
 
+
+DEMO.lp={title:'見本のLP',avatar:'L',skin:'app',
+ note:'体験用の見本です。業種ごとに作った見本のLPで、店名・料金・写真は見本です。ここで押した内容は、どこにも送られません。',
+ about:'お悩み、選ばれる理由、料金、よくあるご質問、申し込みの順で組み立てます。公開したあとも、直したい所を言葉で伝えるだけで直せます（毎月3回まで無料）。',
+ points:[['業種を選ぶ','業種ごとの見本のLPが、スマホで開いたときの最初の画面で出ます。'],['直しを頼む','「もっと柔らかい表現に」のように、言葉で伝えるだけです。']],
+ start:function(u){
+  var L={'ヘアサロン':['assets/lp-salon.jpg','落ち着いた色づかい。初回メニューと予約ボタンを最初の画面に。'],'エステ':['assets/lp-esthe.jpg','個室・女性専用の安心感を最初に伝える構成。'],'ピラティス':['assets/lp-pilates.jpg','体験レッスンの料金と特徴を、ひと目で。'],'整体院':['assets/lp-seitai.jpg','お悩みへの呼びかけから、初回体験のご案内へ。']};
+  u.head('1','業種を選んでください','見本のLPが下に出ます');
+  var slot=u.el('div','tk-shot');
+  u.chips(Object.keys(L),false,function(sel){
+   slot.textContent='';var im=u.el('img');im.src=L[sel[0]][0];im.alt=sel[0]+'の見本のLP';slot.appendChild(im);slot.appendChild(u.el('small',null,L[sel[0]][1]));
+   u.quick([['直しを頼む（体験）',function(){u.quick([['もっと柔らかい表現に',function(){fix('もっと柔らかい表現に')}],['料金を上の方に',function(){fix('料金を上の方に')}]])}]]);
+   slot.parentNode.scrollTop=Math.max(0,slot.offsetTop-8);
+  });
+  u.add(slot);
+  function fix(t){u.add(u.el('div','tk-b me',t));u.later(function(){u.add(u.el('div','tk-b sys','実際は、この一言をもとに担当が直して公開します（毎月3回まで無料）'))},500)}
+ }};
+
+DEMO.keiro={title:'見本のお店（公式LINE）',avatar:'K',
+ note:'体験用の見本です。あいさつ文・数字・画面は見本で、実際の管理画面は簡略にしています。ここで押した内容は、どこにも送られません。',
+ about:'広告・チラシ・SNSごとに専用のリンク（QR）を作って貼るだけです。友だち追加のたびに、どこから来た方かが自動で記録されます。はじめての方と2回目以上の方も、最初のあいさつで自動で分かれます。',
+ points:[['お客様の側','QRを読んで友だち追加すると、あいさつと質問が届きます。'],['お店の側','どの経路から何人増えたかが、画面にすぐ反映されます。']],
+ start:function(u){
+  var N={'Instagram広告':32,'店頭QR':16,'チラシ':11,'Threads':9};
+  function ask(){
+   u.sys('お客様の側：どのQRを読んで友だちになりますか？');
+   u.quick(Object.keys(N).map(function(k){return [k,function(){go(k)}]}));
+  }
+  function go(k){
+   u.sys('「'+k+'」のQRから、友だち追加しました');
+   u.later(function(){u.bot('はじめまして！友だち追加ありがとうございます。\nご来店は初めてですか？');
+    u.quick([['はじめて',function(){ans(k,'はじめて')}],['2回目以上',function(){ans(k,'2回目以上')}]])},600);
+  }
+  function ans(k,a){
+   u.me(a);N[k]++;
+   u.later(function(){u.bot(a==='はじめて'?'ありがとうございます。はじめての方へ、当店のご案内をお送りします。':'いつもありがとうございます。次回のご予約は、下のメニューからどうぞ。');
+    u.later(function(){
+     var c=u.el('div','tk-card tk-wide');c.appendChild(u.el('b',null,'お店の画面：どこから友だちになった？'));
+     var max=Math.max.apply(null,Object.keys(N).map(function(x){return N[x]}));
+     Object.keys(N).forEach(function(x){var r=u.el('div','tk-bar2'+(x===k?' hit':''));r.appendChild(u.el('span',null,x));var bar=u.el('i');bar.style.width=Math.round(N[x]/max*100)+'%';var bw=u.el('div');bw.appendChild(bar);r.appendChild(bw);r.appendChild(u.el('b',null,N[x]+(x===k?'（+1）':'')));c.appendChild(r)});
+     c.appendChild(u.el('small',null,'いま追加した方：経路＝'+k+'／'+a));
+     u.add(c);u.sys('別の経路でも試せます');ask();
+    },700)},600);
+  }
+  ask();
+ }};
+
+DEMO.salonkarte={title:'見本のサロン｜ご予約',avatar:'予',skin:'app',
+ note:'体験用の見本です。メニュー・担当者・空き枠は見本で、実際の画面は簡略にしています。お名前や連絡先は入力しません。ここで押した内容は、どこにも送られません。',
+ about:'お客様はアプリもログインも要りません。メニュー → 担当者 → 日時 → 連絡先の順に選ぶだけです。空き枠は営業時間・シフト・ほかの予約から自動で計算し、同じ枠に2つの予約は入りません。',
+ points:[['お客様の側','○×のカレンダーから、空いている枠を選んで予約します。'],['お店の側','予約が入ると、スタッフのLINEにすぐ知らせが届き、予約表に入ります。']],
+ start:function(u){
+  var pick={};
+  function s1(){u.clear();u.head('1 / 4','メニューを選んでください');
+   [['カット','60分・5,500円'],['カット＋カラー','120分・11,000円'],['トリートメント','45分・4,400円']].forEach(function(m){var c=u.el('div','tk-card tk-wide');c.appendChild(u.el('b',null,m[0]));c.appendChild(u.el('small',null,m[1]));u.btn(c,'これにする',true,function(){pick.menu=m[0];s2()});u.add(c)})}
+  function s2(){u.clear();u.head('2 / 4','担当者を選んでください',pick.menu);
+   ['指名なし','佐藤（見本）','田中（見本）'].forEach(function(n){u.big(n,function(){pick.staff=n;s3()})})}
+  function s3(){u.clear();u.head('3 / 4','日時を選んでください','○を押すと選べます。×は、すでに予約が入っている枠です');
+   var days=['12/24（木）','12/25（金）','12/26（土）'],times=['10:00','13:00','15:00','17:00'],full={'0-1':1,'0-3':1,'1-0':1,'2-1':1,'2-2':1};
+   var g=u.el('div','tk-cal');g.appendChild(u.el('span',null,''));days.forEach(function(d){g.appendChild(u.el('span',null,d))});
+   times.forEach(function(t,ti){g.appendChild(u.el('span',null,t));days.forEach(function(d,di){var b=u.el('button',null,full[di+'-'+ti]?'×':'○');b.type='button';if(full[di+'-'+ti]){b.disabled=true;b.setAttribute('aria-label',d+' '+t+' は満席')}else{b.setAttribute('aria-label',d+' '+t+' を選ぶ');b.addEventListener('click',function(){pick.when=d+' '+t;s4()})}g.appendChild(b)})});
+   u.add(g)}
+  function s4(){u.clear();u.head('4 / 4','連絡先の入力','実際は、お名前と電話番号（またはLINE）を入れます');
+   var c=u.el('div','tk-card tk-wide');c.appendChild(u.el('small',null,'メニュー：'+pick.menu));c.appendChild(u.el('small',null,'担当者：'+pick.staff));c.appendChild(u.el('small',null,'日時：'+pick.when));u.add(c);
+   u.add(u.el('div','tk-b sys','初回のお客様には、ここで前金のご案内が出ます'));
+   u.big('見本のお名前で予約する',function(){done()})}
+  function done(){u.clear();u.head('','ご予約を受け付けました',pick.when+'　'+pick.menu);
+   u.add(u.el('div','tk-b sys','お客様には、確認と前日のお知らせが自動で届きます'));
+   u.later(function(){
+    u.head('','お店の側では');
+    u.add(u.el('div','tk-b','【新しいご予約】\n'+pick.when+'\n'+pick.menu+'／担当：'+pick.staff+'\n山田 花子 様（見本）'));
+    var c=u.el('div','tk-card tk-wide');c.appendChild(u.el('b',null,'予約表（'+pick.when.split(' ')[0]+'）'));c.appendChild(u.el('small',null,pick.when.split(' ')[1]+'　'+pick.menu+'　山田様（見本）'));c.appendChild(u.el('small',null,'この枠は、ほかのお客様からは × になります'));u.add(c);
+    u.big('もう一度ためす',function(){pick={};s1()});
+   },800)}
+  s1();
+ }};
+
+DEMO.kuchikomi={title:'見本の美容室｜口コミ',avatar:'口',skin:'app',
+ note:'体験用の見本です。質問・選択肢・下書きの文は見本で、実際はお店ごとに作ります。ここで押した内容は、どこにも送られず、コピーもされません。',
+ about:'お客様がご自分のスマホで使います。アプリは要りません。メニューや選択肢はお店ごとに作ります。下書きは自由に直せて、Googleマップに投稿するかどうかは、お客様ご本人が決めます。',
+ points:[['はじめに確認','実際に来店した方だけが使えるよう、同意と来店日の確認から始まります。'],['選ぶだけ','メニューと来店の目的を押して選びます。'],['下書きが3案','選んだ内容から下書きが3案できます。']],
+ start:function(u){
+  function s1(){u.clear();u.head('1 / 3','はじめにご確認ください','実際にご来店いただいた方だけがお使いいただけます');
+   var c=u.el('div','tk-card tk-wide');c.appendChild(u.el('small',null,'来店日：本日（見本）'));c.appendChild(u.el('small',null,'・ご自身の体験をもとに書いてください\n・投稿するかどうかは、ご自身で決められます'));u.add(c);
+   u.big('同意して始める',function(){s2()})}
+  function s2(){u.clear();u.head('2 / 3','あてはまるものを選んでください');
+   u.add(u.el('div','tk-lab','受けたメニュー'));var m=u.chips(['カット','カラー','パーマ','トリートメント'],true);
+   u.add(u.el('div','tk-lab','来店の目的'));var g=u.chips(['髪の傷みが気になる','イメージを変えたい','まとまりにくい','白髪が気になる'],true);
+   u.add(u.el('div','tk-lab','よかった所'));var k=u.chips(['話をよく聞いてくれた','説明が分かりやすい','店内が落ち着く'],true);
+   u.big('口コミの下書きを作る',function(){var a=m.get(),b=g.get(),c=k.get();if(!a.length||!b.length){u.quick([]);if(!document.getElementById('tkNeed')){var n=u.el('div','tk-b sys','メニューと来店の目的を、1つ以上選んでください');n.id='tkNeed';u.add(n)}return}s3(a,b,c)})}
+  function s3(a,b,c){u.clear();u.head('3 / 3','下書きが3案できました','自由に直してから、お使いください');
+   var menu=a.join('と'),why=b[0],good=c[0]||'ていねいに対応してくれた';
+   ['「'+why+'」のが悩みで、'+menu+'をお願いしました。'+good+'のが印象に残っています。また伺いたいです。',
+    menu+'で利用しました。来店の理由は「'+why+'」ことでした。'+good+'ので、安心してお任せできました。',
+    '初めて'+menu+'をお願いしました。'+good+'のがよかったです。「'+why+'」という方には合うと思います。'].forEach(function(t,i){
+     var card=u.el('div','tk-card tk-wide');card.appendChild(u.el('b',null,'案 '+(i+1)));var body=u.el('div',null,t);body.style.cssText='font-size:13px;line-height:1.7';card.appendChild(body);
+     u.btn(card,'この案をコピー',true,function(x){x.textContent='コピーしました（体験）';x.disabled=true;u.add(u.el('div','tk-b sys','実際は、このあとGoogleマップを開いて、お客様ご本人が貼り付けて投稿します'))});u.add(card)});
+   u.big('最初からためす',function(){s1()})}
+  s1();
+ }};
+
 /* トップの体験：サービスを切り替える */
 (function(){
  var box=document.getElementById('tkTop'),sw=document.getElementById('tkSwitch');if(!box||!sw)return;
  function pick(id){Array.prototype.slice.call(sw.querySelectorAll('button')).forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-id')===id?'true':'false')});mountDemo(box,id);var a=document.getElementById('tkMore');if(a&&BY[id]){a.href='#'+id;a.textContent=BY[id].name+'をくわしく見る'}}
- Object.keys(DEMO).forEach(function(id){if(!BY[id])return;var b=document.createElement('button');b.type='button';b.setAttribute('data-id',id);b.textContent=BY[id].name;b.addEventListener('click',function(){pick(id)});sw.appendChild(b)});
+ Object.keys(DEMO).filter(function(id){return BY[id]}).sort(function(a,b){return BY[a].stage-BY[b].stage}).forEach(function(id){var b=document.createElement('button');b.type='button';b.setAttribute('data-id',id);b.textContent=BY[id].name;b.addEventListener('click',function(){pick(id)});sw.appendChild(b)});
  pick('makaseru');
 })();
 window.addEventListener('hashchange',route);route();
