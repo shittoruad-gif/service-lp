@@ -649,6 +649,10 @@ table.sttbl .st{display:inline-block;font-family:var(--f-num);font-weight:800;fo
 .tk-shot{align-self:stretch;display:grid;gap:6px}
 .tk-shot img{width:100%;height:auto;border-radius:12px;border:1px solid #D6E4E5;display:block}
 .tk-shot small{font-size:12px;color:#53706F}
+.tk-shot.real{background:#fff;border-radius:14px;padding:9px;box-shadow:0 1px 2px rgba(14,34,54,.12)}
+.tk-shot.real b{font-size:12px;color:#12858A}
+.tk-shot.real a{display:block}
+.tk-shot.tall img{max-width:210px;margin:0 auto}
 .tk-cal{align-self:stretch;display:grid;grid-template-columns:52px repeat(3,minmax(0,1fr));gap:6px;align-items:center;font-size:11.5px;color:#53706F;text-align:center}
 .tk-cal button{font:inherit;font-size:17px;font-weight:800;min-height:44px;border-radius:10px;border:1.5px solid #12858A;background:#fff;color:#12858A;cursor:pointer}
 .tk-cal button:disabled{border-color:#D6E4E5;background:#EDF2F3;color:#9DB4BA;cursor:default}
@@ -1492,6 +1496,7 @@ DEMO.makaseru=(function(){
   }};
 })();
 
+function tkShot(u,src,w,h,cap){var d=u.el('div','tk-shot real'+(h>w?' tall':''));d.appendChild(u.el('b',null,'実際の画面'));var a=document.createElement('a');a.href=src;a.target='_blank';a.rel='noopener';var im=document.createElement('img');im.src=src;im.width=w;im.height=h;im.alt=cap;a.appendChild(im);d.appendChild(a);d.appendChild(u.el('small',null,cap+'（押すと大きく見られます）'));u.add(d)}
 DEMO.threads=(function(){
  var ACC='@mihon_seitai';
  var POSTS=['初めて来られる方から「何を話せばいいですか」とよく聞かれます。\n\nうまく話そうとしなくて大丈夫です。いつから、どんな時に気になるか。それだけ教えてください。\n\n施術の前に、今日やることを説明してから始めます。',
@@ -1514,7 +1519,7 @@ DEMO.threads=(function(){
    posts:function(u){u.bot('今日の投稿の案です。内容をご確認ください。');card(u,POSTS[0])},
    stats:function(u){
     u.bot('直近7日の成績です。\n\n・投稿数：21件\n・表示回数：12,480回（1投稿あたり平均594回）\n・いいね：86／返信：9／リポスト：4\n\n【反応が良かった投稿】\n1. 初めて来られる方から「何を話せばいいですか」とよく聞かれます。…\n　　2,140回表示／いいね18\n2. 雨の日は、予約の変更のご連絡が増えます。…\n　　1,385回表示／いいね11');
-    u.sys('数字は見本です');u.quick([['今日の投稿',function(){u.run('posts')}]]);
+    u.sys('数字は見本です');tkShot(u,'assets/th-posts.jpg',1100,687,'管理画面では、できあがった投稿が一覧に並びます');u.quick([['今日の投稿',function(){u.run('posts')}]]);
    }
   }};
 })();
@@ -1560,7 +1565,7 @@ DEMO.keiro={title:'見本のお店（公式LINE）',avatar:'K',
      var max=Math.max.apply(null,Object.keys(N).map(function(x){return N[x]}));
      Object.keys(N).forEach(function(x){var r=u.el('div','tk-bar2'+(x===k?' hit':''));r.appendChild(u.el('span',null,x));var bar=u.el('i');bar.style.width=Math.round(N[x]/max*100)+'%';var bw=u.el('div');bw.appendChild(bar);r.appendChild(bw);r.appendChild(u.el('b',null,N[x]+(x===k?'（+1）':'')));c.appendChild(r)});
      c.appendChild(u.el('small',null,'いま追加した方：経路＝'+k+'／'+a));
-     u.add(c);u.sys('別の経路でも試せます');ask();
+     u.add(c);if(!u._ks){u._ks=1;tkShot(u,'assets/ke-dashboard.jpg',1000,812,'Keiroの管理画面。友だちの数と、経路ごとの追加数が1画面に並びます')}u.sys('別の経路でも試せます');ask();
     },700)},600);
   }
   ask();
@@ -1591,7 +1596,7 @@ DEMO.salonkarte={title:'見本のサロン｜ご予約',avatar:'予',skin:'app',
     u.head('','お店の側では');
     u.add(u.el('div','tk-b','【新しいご予約】\n'+pick.when+'\n'+pick.menu+'／担当：'+pick.staff+'\n山田 花子 様（見本）'));
     var c=u.el('div','tk-card tk-wide');c.appendChild(u.el('b',null,'予約表（'+pick.when.split(' ')[0]+'）'));c.appendChild(u.el('small',null,pick.when.split(' ')[1]+'　'+pick.menu+'　山田様（見本）'));c.appendChild(u.el('small',null,'この枠は、ほかのお客様からは × になります'));u.add(c);
-    u.big('もう一度ためす',function(){pick={};s1()});
+    tkShot(u,'assets/sk-board.jpg',1100,878,'サロンカルテの予約表。担当者ごとに1日の予約が並びます（お名前は見本）');tkShot(u,'assets/sk-booking-cal.jpg',560,1212,'お客様が見る、実際の予約カレンダー');u.big('もう一度ためす',function(){pick={};s1()});
    },800)}
   s1();
  }};
@@ -1616,7 +1621,7 @@ DEMO.kuchikomi={title:'見本の美容室｜口コミ',avatar:'口',skin:'app',
     '初めて'+menu+'をお願いしました。'+good+'のがよかったです。「'+why+'」という方には合うと思います。'].forEach(function(t,i){
      var card=u.el('div','tk-card tk-wide');card.appendChild(u.el('b',null,'案 '+(i+1)));var body=u.el('div',null,t);body.style.cssText='font-size:13px;line-height:1.7';card.appendChild(body);
      u.btn(card,'この案をコピー',true,function(x){x.textContent='コピーしました（体験）';x.disabled=true;u.add(u.el('div','tk-b sys','実際は、このあとGoogleマップを開いて、お客様ご本人が貼り付けて投稿します'))});u.add(card)});
-   u.big('最初からためす',function(){s1()})}
+   tkShot(u,'assets/ku-result.jpg',560,1212,'口コミ作成アプリで、下書きが3案できた所');u.big('最初からためす',function(){s1()})}
   s1();
  }};
 
